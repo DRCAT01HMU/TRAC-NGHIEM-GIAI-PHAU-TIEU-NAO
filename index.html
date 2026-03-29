@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRẮC NGHIỆM GIẢI PHẪU TIỂU NÃO</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f1f1; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #10b981; border-radius: 10px; } /* emerald-500 */
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #059669; } /* emerald-600 */
+        .option-transition { transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1); }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- VÙNG HIỂN THỊ GIAO DIỆN REACT -->
+    <div id="root"></div>
+
+    <!-- KHU VỰC CHỨA DỮ LIỆU CÂU HỎI ĐƯỢC NHÚNG SẴN 100 CÂU -->
+    <script type="text/template" id="quizData">
+CÂU HỎI TRẮC NGHIỆM GIẢI PHẪU TIỂU NÃO
+TEAMDRCAT
+Tài liệu được biên soạn dựa trên kiến thức chuẩn Y HÀ NỘI
+ 
+Phần I: Giải phẫu Đại thể và Vi thể của Tiểu não 
+Mục 1.1: Vị trí, Hình thể bên ngoài, Các thùy và Khe
+Câu 1: Tiểu não nằm ở vị trí nào trong hộp sọ?
+A. Hố sọ trước, trước hành não và cầu não.
+B. Hố sọ giữa, trên hành não và cầu não.
+C. Hố sọ sau, sau hành não và cầu não.
+D. Hố sọ sau, trước hành não và cầu não.
+Đáp án: C
+Giải thích: Tiểu não nằm trong hố sọ sau, chiếm phần lớn không gian của hố sọ này. Vị trí của nó là ở phía sau của hai cấu trúc quan trọng của thân não là hành não và cầu não.
+Câu 2: Cấu trúc nào ngăn cách mặt trên của tiểu não với đại não?
+A. Liềm đại não
+B. Lều tiểu não
+C. Màn tủy trên
+D. Màng cứng
+Đáp án: B
+Giải thích: Lều tiểu não là một nếp gấp của màng cứng, có hình dạng như một cái lều, ngăn cách khoang sọ thành tầng trên lều (chứa đại não) và tầng dưới lều (chứa tiểu não và thân não). Do đó, nó ngăn cách trực tiếp mặt trên của tiểu não với thùy chẩm và thùy thái dương của đại não. Việc hiểu rõ cấu trúc này rất quan trọng trong lâm sàng, vì nó tạo ra một khoang kín (hố sọ sau), khi áp lực trong khoang này tăng lên có thể gây tụt kẹt các cấu trúc não.
+Câu 3: Vùng dọc giữa của tiểu não, có đặc điểm thắt lại, được gọi là gì?
+A. Bán cầu tiểu não
+B. Thung lũng tiểu não
+C. Hạnh nhân tiểu não
+D. Nhộng tiểu não
+Đáp án: D
+Giải thích: Tiểu não được cấu tạo bởi một vùng trung tâm hẹp và dài theo trục trước-sau, gọi là nhộng. Hai bên nhộng là hai khối lớn hơn gọi là các bán cầu tiểu não.
+Câu 4: Khe chính của tiểu não có vai trò phân chia cấu trúc nào?
+A. Thùy nhung cục và thân tiểu não
+B. Thùy trước và thùy sau
+C. Nhộng và bán cầu tiểu não
+D. Thùy sau và thùy nhung cục
+Đáp án: B
+Giải thích: Thân tiểu não (phần tiểu não còn lại sau khi tách thùy nhung cục) được chia thành hai thùy lớn bởi một khe sâu gọi là khe chính. Phần nằm phía trước khe này là thùy trước, và phần lớn hơn nằm phía sau là thùy sau.
+Câu 5: Khe sau bên ngăn cách thùy nào với phần còn lại của tiểu não?
+A. Thùy trước
+B. Thùy sau
+C. Thùy nhung cục
+D. Thùy đỉnh
+Đáp án: C
+Giải thích: Khe sau bên là một mốc giải phẫu quan trọng, phân định ranh giới giữa thùy nhung cục (phần cổ xưa nhất về mặt phát sinh loài) và thân tiểu não (bao gồm thùy trước và thùy sau).
+Câu 6: Cấu trúc nào của tiểu não có ý nghĩa lâm sàng đặc biệt quan trọng do nguy cơ bị tụt xuống lỗ lớn xương chẩm khi có tăng áp lực nội sọ ở hố sau?
+A. Cục
+B. Nhung
+C. Hạnh nhân
+D. Lưỡi
+Đáp án: C
+Giải thích: Hạnh nhân tiểu não là hai tiểu thùy nhỏ nằm ở mặt dưới của bán cầu tiểu não, ngay cạnh đường giữa và gần lỗ lớn xương chẩm. Khi áp lực trong hố sọ sau tăng cao (do khối u, xuất huyết...), hạnh nhân có thể bị đẩy xuống dưới, chui qua lỗ lớn và chèn ép vào hành não. Hành não chứa các trung tâm sinh tồn (hô hấp, tim mạch), do đó tụt kẹt hạnh nhân là một cấp cứu ngoại thần kinh đe dọa tính mạng.
+Câu 7: Thùy nhung cục được tạo thành từ hai thành phần nào?
+A. Cục ở nhộng và nhung ở bán cầu
+B. Nhung ở nhộng và cục ở bán cầu
+C. Hạnh nhân ở nhộng và cục ở bán cầu
+D. Lưỡi ở nhộng và nhung ở bán cầu
+Đáp án: A
+Giải thích: Thùy nhung cục bao gồm hai phần: cục, là phần dưới cùng của nhộng, và nhung, là phần tương ứng nằm ở bán cầu tiểu não. Hai phần này được nối với nhau và cùng tạo thành một đơn vị chức năng là tiền đình-tiểu não.
+Câu 8: Vùng cạnh nhộng được định nghĩa là:
+A. Vùng dọc giữa của tiểu não.
+B. Toàn bộ phần bán cầu tiểu não.
+C. Phần bán cầu tiểu não nằm sát nhộng, trong khoảng 1-2 cm.
+D. Phần của nhộng nằm trong thung lũng.
+Đáp án: C
+Giải thích: Vùng cạnh nhộng là một dải mô tiểu não thuộc bán cầu, nằm ngay sát hai bên của nhộng. Vùng này có ý nghĩa chức năng vì nó cùng với nhộng tạo nên tủy-tiểu não, có vai trò trong việc kiểm soát các cơ phần ngọn chi.
+Câu 9: Thùy lớn nhất của tiểu não, nằm ở cả mặt trên và mặt dưới, là thùy nào?
+A. Thùy trước
+B. Thùy sau
+C. Thùy nhung cục
+D. Thùy cạnh trung tâm
+Đáp án: B
+Giải thích: Thùy sau là thùy lớn nhất, chiếm phần lớn khối lượng của tiểu não. Nó trải dài từ khe chính ở mặt trên, vòng ra sau và xuống cả mặt dưới của tiểu não. Về mặt chức năng, thùy này chủ yếu thuộc về tân tiểu não, liên quan đến việc lập kế hoạch vận động.
+Câu 10: Thung lũng của tiểu não là gì?
+A. Rãnh nông ngăn cách các lá tiểu não.
+B. Vùng trũng sâu ở mặt trên tiểu não.
+C. Vùng trũng sâu ở mặt dưới, nơi có nhộng dưới nằm.
+D. Khe hẹp ngăn cách tiểu não và cầu não.
+Đáp án: C
+Giải thích: Mặt dưới của tiểu não có một vùng trũng sâu ở đường giữa, được gọi là thung lũng. Phần dưới của nhộng nằm trong thung lũng này và được phân cách rõ ràng với hai bán cầu tiểu não ở hai bên.
+Câu 11: Trần của phần trên não thất IV được tạo nên bởi cấu trúc nào sau đây?
+A. Nhộng tiểu não và hạnh nhân tiểu não
+B. Các cuống tiểu não trên và màn tủy trên
+C. Các cuống tiểu não dưới và màn tủy dưới
+D. Cầu não và hành não
+Đáp án: B
+Giải thích: Phần trên của mái não thất IV (một khoang chứa dịch não tủy) được hình thành bởi hai cuống tiểu não trên và một tấm chất trắng mỏng gọi là màn tủy trên bắc cầu giữa chúng.
+Câu 12: Nhộng trên và nhộng dưới khác nhau về mối liên quan với các bán cầu như thế nào?
+A. Nhộng trên phân cách rõ, nhộng dưới hòa lẫn.
+B. Nhộng trên hòa lẫn, nhộng dưới phân cách rõ.
+C. Cả hai đều hòa lẫn vào các bán cầu.
+D. Cả hai đều được phân cách rõ với các bán cầu.
+Đáp án: B
+Giải thích: Ở mặt trên, ranh giới giữa nhộng trên và các bán cầu không rõ ràng, chúng gần như hòa lẫn vào nhau. Ngược lại, ở mặt dưới, nhộng dưới nằm trong thung lũng và được phân cách rất rõ với các bán cầu ở hai bên.
+Câu 13: Hạnh nhân tiểu não nằm ở hai bên của cấu trúc nào?
+A. Lưỡi
+B. Đỉnh
+C. Tháp
+D. Cục
+Đáp án: D
+Giải thích: Các hạnh nhân tiểu não nằm ở hai bên của cục, là một phần của thùy nhung cục. Vị trí giải phẫu này rất quan trọng về mặt lâm sàng.
+Câu 14: Phần gần nhộng của các bán cầu, ở 1-2 cm bên ngoài nhộng, được gọi là gì?
+A. Vùng tân tiểu não
+B. Vùng cựu tiểu não
+C. Vùng cạnh nhộng
+D. Vùng tiền đình - tiểu não
+Đáp án: C
+Giải thích: Vùng cạnh nhộng là một dải chức năng quan trọng, cùng với nhộng tạo thành tủy-tiểu não.
+Câu 15: Động mạch nào có đường đi đặc trưng liên quan đến hạnh nhân tiểu não và là một mốc quan trọng trên phim chụp mạch?
+A. Động mạch tiểu não trên
+B. Động mạch tiểu não dưới trước
+C. Động mạch tiểu não dưới sau
+D. Động mạch não sau
+Đáp án: C
+Giải thích: Hạnh nhân tiểu não là một mốc trong đọc phim chụp mạch vì nó gắn liền với đường cong đặc trưng trong đường đi của động mạch tiểu não dưới sau (PICA).
+Mục 1.2: Cấu trúc Vỏ Tiểu não
+Câu 16: Thứ tự chính xác của ba lớp vỏ tiểu não từ bề mặt vào sâu là:
+A. Lớp hạt, lớp Purkinje, lớp phân tử.
+B. Lớp phân tử, lớp hạt, lớp Purkinje.
+C. Lớp phân tử, lớp Purkinje, lớp hạt.
+D. Lớp Purkinje, lớp phân tử, lớp hạt.
+Đáp án: C
+Giải thích: Vỏ tiểu não có cấu trúc 3 lớp rất đặc trưng. Từ ngoài vào trong bao gồm: Lớp phân tử (nông nhất, chứa nhánh cành của tế bào Purkinje và các sợi song song), lớp tế bào Purkinje (một hàng tế bào Purkinje duy nhất), và lớp tế bào hạt (sâu nhất, chứa rất nhiều tế bào hạt).
+Câu 17: Tế bào nào là nơron chính và là loại sợi trục duy nhất đi ra khỏi vỏ tiểu não?
+A. Tế bào hạt
+B. Tế bào Golgi
+C. Tế bào Purkinje
+D. Tế bào rổ
+Đáp án: C
+Giải thích: Tế bào Purkinje là đơn vị đầu ra của vỏ tiểu não. Sợi trục của chúng đi từ vỏ tiểu não đến các nhân sâu của tiểu não (hoặc đến các nhân tiền đình trong trường hợp của thùy nhung cục), mang theo tín hiệu đã được xử lý. Tất cả các tế bào khác trong vỏ đều là các nơron liên hợp nội tại.
+Câu 18: Sợi leo có nguồn gốc từ đâu?
+A. Các nhân cầu não
+B. Tủy sống
+C. Phức hợp trám dưới
+D. Các nhân tiền đình
+Đáp án: C
+Giải thích: Sợi leo là một trong hai loại sợi đến chính của tiểu não. Chúng xuất phát duy nhất từ phức hợp nhân trám dưới ở hành não đối bên, sau đó bắt chéo và đi vào tiểu não. Mỗi sợi leo tạo ra một synap cực mạnh với một tế bào Purkinje duy nhất.
+Câu 19: Sợi rêu synap chủ yếu với loại tế bào nào trong vỏ tiểu não?
+A. Tế bào Purkinje
+B. Tế bào hạt
+C. Tế bào rổ
+D. Tế bào sao
+Đáp án: B
+Giải thích: Sợi rêu là loại sợi đến thứ hai, có nguồn gốc từ nhiều nơi khác nhau (tủy sống, nhân cầu, nhân tiền đình...). Chúng không synap trực tiếp với tế bào Purkinje mà synap với các tế bào hạt trong lớp hạt. Thông tin từ sợi rêu sau đó được truyền đến tế bào Purkinje một cách gián tiếp thông qua các sợi song song.
+Câu 20: Sợi song song là sợi trục của loại tế bào nào?
+A. Tế bào Purkinje
+B. Tế bào Golgi
+C. Tế bào hạt
+D. Tế bào rổ
+Đáp án: C
+Giải thích: Tế bào hạt, sau khi nhận tín hiệu từ sợi rêu, sẽ cho ra một sợi trục đi lên lớp phân tử. Tại đây, sợi trục này chia thành hai nhánh chạy ngược chiều nhau, vuông góc với mặt phẳng của cây nhánh cành tế bào Purkinje. Các sợi trục này được gọi là sợi song song.
+Câu 21: Mối quan hệ không gian giữa các sợi song song và cây nhánh cành của tế bào Purkinje có ý nghĩa chức năng gì?
+A. Chúng chạy song song với nhau, cho phép một sợi song song kích thích mạnh một tế bào Purkinje.
+B. Chúng chạy vuông góc với nhau, cho phép một sợi song song kích thích một dãy các tế bào Purkinje.
+C. Chúng không có mối quan hệ không gian cố định.
+D. Chúng tạo thành synap ức chế trực tiếp lên thân tế bào Purkinje.
+Đáp án: B
+Giải thích: Đây là một đặc điểm kiến trúc vi thể cực kỳ quan trọng của tiểu não. Cây nhánh cành của tế bào Purkinje phẳng như một chiếc quạt, trong khi các sợi song song chạy xuyên qua những "chiếc quạt" này theo một góc vuông. Cấu trúc dạng lưới này cho phép một sợi song song (mang một mẩu thông tin) có thể tiếp xúc và kích thích hàng ngàn tế bào Purkinje khác nhau nằm trên đường đi của nó. Ngược lại, một tế bào Purkinje có thể nhận tín hiệu từ hàng trăm ngàn sợi song song khác nhau. Cấu trúc này được cho là nền tảng cho khả năng nhận dạng mẫu và định thời gian của tiểu não.
+Câu 22: Tất cả các tế bào sau đây đều là nơron liên hợp ức chế trong vỏ tiểu não, NGOẠI TRỪ:
+A. Tế bào rổ
+B. Tế bào sao
+C. Tế bào Golgi
+D. Tế bào hạt
+Đáp án: D
+Giải thích: Tế bào rổ, tế bào sao và tế bào Golgi là các nơron liên hợp có chức năng ức chế, giúp điều chỉnh và định hình dòng tín hiệu trong vỏ tiểu não. Ngược lại, tế bào hạt là nơron liên hợp duy nhất có chức năng kích thích trong vỏ tiểu não; chúng sử dụng glutamate làm chất dẫn truyền thần kinh để kích thích tế bào Purkinje thông qua các sợi song song.
+Câu 23: Sợi leo synap với phần nào của tế bào Purkinje?
+A. Sợi trục
+B. Thân tế bào
+C. Phần gần của cây nhánh cành
+D. Phần xa của cây nhánh cành
+Đáp án: C
+Giải thích: Sợi leo quấn quanh thân và các nhánh cành gần của tế bào Purkinje, tạo ra một trong những kết nối synap mạnh nhất trong hệ thần kinh. Mỗi xung động từ sợi leo gây ra một đợt khử cực phức tạp và mạnh mẽ ở tế bào Purkinje, được cho là đóng vai trò như một "tín hiệu lỗi" hoặc "tín hiệu dạy" trong học tập vận động.
+Câu 24: Vai trò của các nếp gấp tạo thành các lá trên bề mặt tiểu não là gì?
+A. Để phân chia các thùy chức năng.
+B. Để làm tăng đáng kể diện tích bề mặt của vỏ tiểu não.
+C. Để chứa các nhân sâu của tiểu não.
+D. Để tạo ra các rãnh cho mạch máu.
+Đáp án: B
+Giải thích: Tương tự như các nếp cuộn của vỏ đại não, các lá tiểu não là một chiến lược để "đóng gói" một diện tích bề mặt vỏ não khổng lồ vào một không gian hạn chế. 85% diện tích bề mặt vỏ tiểu não bị che khuất trong các rãnh giữa các lá, và tổng diện tích này bằng khoảng ba phần tư diện tích vỏ đại não.
+Câu 25: Tế bào Golgi có thân nằm ở lớp nào và có chức năng chính là gì?
+A. Lớp phân tử, ức chế tế bào Purkinje.
+B. Lớp hạt, ức chế tế bào hạt (cơ chế feedback).
+C. Lớp Purkinje, kích thích tế bào Purkinje.
+D. Lớp hạt, kích thích tế bào hạt (cơ chế feedforward).
+Đáp án: B
+Giải thích: Tế bào Golgi có thân nằm trong lớp hạt. Chúng nhận tín hiệu kích thích từ các sợi song song (ở lớp phân tử) và sợi rêu (ở lớp hạt), sau đó chúng tạo synap ức chế lên chính các tế bào hạt. Điều này tạo ra một vòng lặp phản hồi âm, giúp điều chỉnh mức độ và thời gian hoạt động của các tế bào hạt, qua đó kiểm soát lượng thông tin được truyền lên lớp phân tử.
+Câu 26: Tất cả các sợi đến tiểu não (sợi leo và sợi rêu) đều tách ra các nhánh bên để synap với cấu trúc nào trước khi chúng đi đến vỏ tiểu não?
+A. Vỏ đại não
+B. Cấu tạo lưới
+C. Các nhân của tiểu não
+D. Đồi thị
+Đáp án: C
+Giải thích: Đây là một nguyên tắc tổ chức quan trọng. Mọi thông tin đi vào tiểu não đều được gửi đồng thời đến hai nơi: một bản sao "thô" được gửi đến các nhân sâu thông qua các nhánh bên kích thích, và một bản sao khác được gửi đến vỏ tiểu não để xử lý "tinh vi". Tín hiệu đầu ra ức chế từ vỏ sau đó sẽ điều chỉnh lại hoạt động của các nhân sâu. Điều này cho phép các nhân sâu so sánh thông tin đầu vào với kết quả xử lý của vỏ.
+Câu 27: Sợi trục của tế bào Purkinje từ vỏ của thùy nhung cục có một điểm đặc biệt là:
+A. Chúng không đi đến các nhân tiểu não mà đi thẳng tới thân não.
+B. Chúng là sợi kích thích thay vì ức chế.
+C. Chúng đi đến tất cả bốn đôi nhân tiểu não.
+D. Chúng tạo thành cuống tiểu não giữa.
+Đáp án: A
+Giải thích: Đây là một ngoại lệ quan trọng của quy tắc chung. Trong khi hầu hết các tế bào Purkinje phóng chiếu đến các nhân sâu của tiểu não, một số sợi từ vỏ của thùy nhung cục (tiền đình-tiểu não) bỏ qua các nhân sâu và đi thẳng đến các nhân tiền đình ở thân não. Điều này cho phép một con đường phản xạ cực nhanh để điều chỉnh thăng bằng và vận động mắt.
+Câu 28: Chức năng của tế bào rổ là gì?
+A. Kích thích tế bào Purkinje.
+B. Kích thích tế bào hạt.
+C. Ức chế các tế bào Purkinje lân cận.
+D. Ức chế các tế bào hạt.
+Đáp án: C
+Giải thích: Tế bào rổ là một nơron ức chế trong lớp phân tử. Sợi trục của nó chạy ngang và tạo thành một cấu trúc giống như cái rổ bao quanh thân của các tế bào Purkinje lân cận. Khi được kích hoạt bởi các sợi song song, tế bào rổ sẽ ức chế các tế bào Purkinje ở hai bên của dãy tế bào đang được kích thích. Cơ chế này được gọi là ức chế bên, giúp làm tăng độ tương phản và độ chính xác của tín hiệu đầu ra từ vỏ tiểu não.
+Câu 29: So sánh nào sau đây về sợi leo và sợi rêu là đúng nhất về mặt chức năng?
+A. Cả hai đều mang thông tin về cảm giác bản thể.
+B. Sợi leo mang "tín hiệu lỗi" mạnh mẽ, sợi rêu mang "thông tin ngữ cảnh" đa dạng.
+C. Sợi leo mang thông tin từ vỏ não, sợi rêu mang thông tin từ tủy sống.
+D. Sợi leo kích thích, sợi rêu ức chế.
+Đáp án: B
+Giải thích: Dựa trên cấu trúc synap và nguồn gốc, hai hệ thống sợi đến này được cho là có vai trò chức năng khác nhau. Sợi rêu, với nguồn gốc đa dạng và synap phân kỳ (một sợi rêu kích thích nhiều tế bào hạt), mang thông tin về trạng thái hiện tại của cơ thể và môi trường ("ngữ cảnh"). Sợi leo, với nguồn gốc duy nhất từ nhân trám dưới và synap một-một cực mạnh với tế bào Purkinje, được cho là truyền đi một tín hiệu đặc biệt, có thể là một "sự kiện bất ngờ" hoặc một "lỗi vận động", có vai trò quan trọng trong việc điều chỉnh và học các kỹ năng vận động mới.
+Câu 30: Diện tích bề mặt của vỏ tiểu não so với vỏ đại não là bao nhiêu?
+A. Bằng khoảng một phần tư.
+B. Bằng khoảng một nửa.
+C. Bằng khoảng ba phần tư.
+D. Bằng diện tích vỏ đại não.
+Đáp án: C
+Giải thích: Mặc dù có kích thước nhỏ hơn nhiều, nhờ vào các nếp gấp cực kỳ dày đặc tạo thành các lá, tiểu não có một diện tích bề mặt vỏ não đáng kinh ngạc, được ước tính bằng khoảng 75% diện tích bề mặt của vỏ đại não. Điều này phản ánh khả năng xử lý thông tin khổng lồ của nó.
+ 
+Phần II: Các Nhân sâu và Đường dẫn truyền Thần kinh 
+Mục 2.1: Các Nhân Tiểu não
+Câu 31: Thứ tự chính xác của các nhân tiểu não, kể từ đường giữa ra hai bên là:
+A. Răng, Nút, Cầu, Nóc.
+B. Nóc, Xen (Cầu, Nút), Răng.
+C. Nóc, Răng, Nút, Cầu.
+D. Cầu, Nút, Răng, Nóc.
+Đáp án: B
+Giải thích: Bốn đôi nhân tiểu não được sắp xếp theo một thứ tự không gian nhất định trong chất trắng. Từ trong cùng (gần đường giữa nhất) ra ngoài là: nhân Nóc, nhân Xen - bao gồm nhân Cầu và nhân Nút - và ngoài cùng là nhân Răng.
+Câu 32: Nhân xen là tên gọi chung cho hai cụm tế bào nào?
+A. Nhân nóc và nhân răng
+B. Nhân cầu và nhân nút
+C. Nhân răng và nhân cầu
+D. Nhân nóc và nhân nút
+Đáp án: B
+Giải thích: Nhân xen nằm giữa nhân nóc và nhân răng. Nó không phải là một nhân đơn lẻ mà bao gồm hai nhân nhỏ hơn là nhân cầu (nằm trong hơn) và nhân nút (nằm ngoài hơn).
+Câu 33: Các nhân tiểu não nhận các tín hiệu đầu vào ức chế từ đâu?
+A. Các sợi leo từ phức hợp trám dưới.
+B. Các sợi rêu từ các nguồn khác nhau.
+C. Các nhánh bên của các sợi đến tiểu não.
+D. Các tế bào Purkinje của vỏ tiểu não.
+Đáp án: D
+Giải thích: Tín hiệu đầu ra từ vỏ tiểu não, được mang bởi sợi trục của tế bào Purkinje, là tín hiệu ức chế (sử dụng GABA làm chất dẫn truyền). Tín hiệu này tác động lên các nhân sâu, có vai trò điều chỉnh và "gọt giũa" hoạt động của chúng.
+Câu 34: Các nhân tiểu não nhận các tín hiệu đầu vào kích thích từ đâu?
+A. Các tế bào Purkinje của vỏ tiểu não.
+B. Các tế bào Golgi của vỏ tiểu não.
+C. Các nhánh bên của các sợi đến tiểu não (sợi leo và sợi rêu).
+D. Các tế bào rổ của vỏ tiểu não.
+Đáp án: C
+Giải thích: Trước khi đi đến vỏ tiểu não, cả sợi leo và sợi rêu đều tách ra các nhánh bên. Các nhánh bên này tạo synap kích thích trực tiếp lên các nơron trong các nhân sâu. Điều này tạo ra một tín hiệu "nền" kích thích cho các nhân.
+Câu 35: Vai trò của sự tương tác giữa tín hiệu kích thích từ nhánh bên và tín hiệu ức chế từ tế bào Purkinje tại các nhân sâu là gì?
+A. Tín hiệu ức chế hoàn toàn xóa bỏ tín hiệu kích thích.
+B. Tín hiệu kích thích đặt ra một mức hoạt động nền, sau đó được tín hiệu ức chế điều chỉnh một cách tinh vi.
+C. Hai tín hiệu này hoạt động độc lập và không tương tác.
+D. Tín hiệu kích thích chỉ hoạt động khi không có tín hiệu ức chế.
+Đáp án: B
+Giải thích: Mô hình hoạt động của các nhân sâu là một ví dụ điển hình của sự tích hợp thần kinh. Các nhân không phải là một trạm chuyển tiếp thụ động. Chúng nhận một luồng kích thích liên tục từ các sợi đến, tạo ra một xu hướng phát xung. Sau đó, các tín hiệu ức chế có cấu trúc và định thời chính xác từ vỏ tiểu não sẽ "chạm khắc" lên hoạt động nền này, tạo ra một tín hiệu đầu ra được điều chỉnh tinh vi, phù hợp với yêu cầu của vận động. Đây là cơ chế tính toán cuối cùng của tiểu não.
+Câu 36: Nhân nóc phóng chiếu các sợi đi của nó chủ yếu qua cuống tiểu não nào?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Không đi qua cuống nào
+Đáp án: C
+Giải thích: Nhân nóc, liên quan đến chức năng tiền đình và thăng bằng, gửi các sợi đầu ra của nó đến các nhân tiền đình và cấu tạo lưới ở thân não thông qua cuống tiểu não dưới.
+Câu 37: Nhân răng phóng chiếu các sợi đi của nó chủ yếu qua cuống tiểu não nào?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Cả ba cuống
+Đáp án: A
+Giải thích: Nhân răng là nhân lớn nhất và liên quan đến chức năng của tân tiểu não (lập kế hoạch vận động). Các sợi đầu ra của nó tạo thành phần lớn của cuống tiểu não trên, đi lên để synap với nhân bụng bên của đồi thị, sau đó thông tin được chuyển tiếp đến vỏ não vận động.
+Câu 38: Chất dẫn truyền thần kinh được sử dụng bởi các tế bào Purkinje để tác động lên các nhân sâu là:
+A. Glutamate
+B. Acetylcholine
+C. Dopamine
+D. GABA 
+Đáp án: D
+Giải thích: GABA là chất dẫn truyền thần kinh ức chế chính trong não bộ. Các tế bào Purkinje sử dụng GABA để ức chế hoạt động của các nơron trong các nhân sâu của tiểu não.
+Câu 39: Ngoài các nhánh bên từ sợi đến, nhân nóc còn nhận các sợi đến trực tiếp từ đâu?
+A. Vỏ não vận động
+B. Nhân đỏ
+C. Thần kinh và các nhân tiền đình
+D. Mái trung não
+Đáp án: C
+Giải thích: Do mối liên hệ chức năng chặt chẽ với hệ thống thăng bằng, nhân nóc nhận các sợi đến trực tiếp từ cả dây thần kinh tiền đình (thần kinh sọ VIII) và các nhân tiền đình ở thân não.
+Câu 40: Nhân nào của tiểu não có hình dạng giống một chiếc ví nhàu, với rốn hướng vào đường giữa?
+A. Nhân nóc
+B. Nhân cầu
+C. Nhân nút
+D. Nhân răng
+Đáp án: D
+Giải thích: Nhân răng có hình dạng rất đặc trưng, được mô tả là giống một chiếc túi hoặc ví bị vò nhàu, với một khe hở (rốn) hướng về phía đường giữa. Các sợi trục đi ra từ nhân răng chui ra qua rốn này.
+Câu 41: Một ít sợi đỏ-tiểu não tận cùng ở nhân nào?
+A. Nhân nóc
+B. Nhân xen
+C. Nhân răng
+D. Tất cả các nhân trên
+Đáp án: B
+Giải thích: Một đường dẫn truyền nhỏ, sợi đỏ-tiểu não, tận cùng ở nhân xen. Đường này là một phần của vòng lặp phức tạp hơn liên quan đến tủy-tiểu não (nhân xen -> nhân đỏ -> nhân trám dưới -> tủy-tiểu não).
+Câu 42: Sợi trục từ nhân răng, sau khi đi qua cuống tiểu não trên, sẽ tận cùng chủ yếu ở đâu?
+A. Nhân đỏ
+B. Cấu tạo lưới
+C. Nhân bụng bên của đồi thị
+D. Các nhân cầu não
+Đáp án: C
+Giải thích: Con đường đầu ra chính của tân tiểu não là từ nhân răng, qua cuống tiểu não trên, bắt chéo, rồi đi đến nhân bụng bên (VL) của đồi thị. Từ đồi thị, thông tin được chuyển tiếp đến các vùng vỏ não vận động và trước vận động để tham gia vào việc lập kế hoạch và khởi động các cử động tự ý.
+Câu 43: Sợi trục từ nhân xen, sau khi đi qua cuống tiểu não trên, sẽ tận cùng ở đâu?
+A. Các nhân tiền đình và cấu tạo lưới
+B. Nhân đỏ và nhân bụng bên của đồi thị
+C. Chỉ ở nhân đỏ
+D. Chỉ ở các nhân cầu não
+Đáp án: B
+Giải thích: Các sợi từ nhân xen (liên quan đến tủy-tiểu não) có hai đích đến chính sau khi đi qua cuống tiểu não trên: một số tận cùng ở nhân đỏ (tham gia vào đường vỏ-gai bên), và một số khác đi cùng các sợi từ nhân răng đến nhân bụng bên của đồi thị, sau đó lên vỏ脑 vận động.
+Câu 44: Nếu các tế bào Purkinje phóng chiếu đến nhân răng bị phá hủy, hoạt động đầu ra của nhân răng sẽ thay đổi như thế nào?
+A. Giảm đi hoặc mất hẳn.
+B. Không thay đổi.
+C. Trở nên quá mức và không được điều chỉnh.
+D. Chuyển từ kích thích sang ức chế.
+Đáp án: C
+Giải thích: Tế bào Purkinje có vai trò ức chế, "hãm" bớt hoạt động của nhân răng. Nếu mất đi sự ức chế này, nhân răng sẽ chỉ còn nhận tín hiệu kích thích từ các nhánh bên của sợi đến. Kết quả là nhân răng sẽ phát xung một cách quá mức, không được kiểm soát và điều chỉnh, dẫn đến các cử động mất phối hợp, run và rối tầm.
+Câu 45: Nhân tiểu não nào nằm sát với đường giữa và gần như tiếp xúc với nóc của não thất IV?
+A. Nhân răng
+B. Nhân nút
+C. Nhân cầu
+D. Nhân nóc
+Đáp án: D
+Giải thích: Nhân nóc là nhân nằm trong cùng, gần đường giữa nhất, và có liên quan giải phẫu chặt chẽ với mái của não thất IV.
+Mục 2.2: Các Cuống Tiểu não và Chất trắng
+Câu 46: Trên thiết đồ dọc giữa tiểu não, chất trắng ở vùng nhộng có kiểu phân nhánh đặc trưng được gọi là gì?
+A. Cây sống tiểu não 
+B. Thể chai
+C. Vòm não
+D. Bao trong
+Đáp án: A
+Giải thích: Khi cắt dọc theo đường giữa, khối chất trắng của tiểu não và các nhánh của nó tỏa vào các lá tiểu não tạo nên một hình ảnh giống như cành cây, được gọi một cách hoa mỹ là "cây sống".
+Câu 47: Cuống tiểu não nào được tạo nên gần như hoàn toàn bởi các sợi cầu-tiểu não?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Cả ba cuống
+Đáp án: B
+Giải thích: Cuống tiểu não giữa là cuống lớn nhất và có thành phần đơn giản nhất. Nó chỉ chứa một loại sợi duy nhất: các sợi cầu-tiểu não, bắt nguồn từ các nhân cầu ở bên đối diện và đi vào tiểu não. Kích thước khổng lồ của nó phản ánh tầm quan trọng của vòng lặp vỏ não-cầu não-tiểu não trong việc kiểm soát vận động ở người.
+Câu 48: Cuống tiểu não nào chủ yếu được tạo nên bởi các sợi đi từ tiểu não?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Cuống tiểu não dưới và giữa
+Đáp án: A
+Giải thích: Cuống tiểu não trên là đường ra chính của tiểu não. Nó chứa các sợi đi từ nhân răng (đến đồi thị) và nhân xen (đến nhân đỏ và đồi thị). Mặc dù có chứa một vài sợi đến (như dải tủy-tiểu não trước), thành phần chủ yếu của nó là các sợi đi.
+Câu 49: Thành phần sợi đến lớn nhất trong cuống tiểu não dưới là gì?
+A. Dải tủy-tiểu não sau
+B. Các sợi tiền đình-tiểu não
+C. Các sợi trám-tiểu não
+D. Các sợi lưới-tiểu não
+Đáp án: C
+Giải thích: Cuống tiểu não dưới là một cuống hỗn hợp, chứa cả sợi đến và sợi đi. Trong số các sợi đến, thành phần lớn nhất và quan trọng nhất là các sợi trám-tiểu não, xuất phát từ phức hợp nhân trám dưới đối bên.
+Câu 50: Dải tủy-tiểu não trước và dải tủy-tiểu não sau đi vào tiểu não qua các cuống nào?
+A. Cả hai đều qua cuống dưới.
+B. Cả hai đều qua cuống trên.
+C. Trước qua cuống trên, sau qua cuống dưới.
+D. Trước qua cuống dưới, sau qua cuống trên.
+Đáp án: C
+Giải thích: Hai dải tủy-tiểu não mang thông tin cảm giác bản thể không ý thức từ tủy sống đến tiểu não nhưng đi theo hai con đường khác nhau. Dải tủy-tiểu não sau đi vào tiểu não qua cuống tiểu não dưới cùng bên. Dải tủy-tiểu não trước bắt chéo hai lần (một lần ở tủy sống, một lần nữa trong tiểu não) và đi vào qua cuống tiểu não trên.
+Câu 51: Các sợi đi từ nhân nóc và thùy nhung cục (sợi tiểu não-tiền đình) rời tiểu não qua cuống nào?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Không đi qua cuống
+Đáp án: C
+Giải thích: Các sợi đi từ các cấu trúc của tiền đình-tiểu não (thùy nhung cục và nhân nóc) đi đến các nhân tiền đình và cấu tạo lưới thông qua cuống tiểu não dưới.
+Câu 52: Một tổn thương cắt ngang hoàn toàn cuống tiểu não giữa bên phải sẽ làm gián đoạn luồng thông tin từ đâu đến đâu?
+A. Từ bán cầu tiểu não phải đến các nhân cầu trái.
+B. Từ các nhân cầu trái đến bán cầu tiểu não phải.
+C. Từ tủy sống đến bán cầu tiểu não phải.
+D. Từ bán cầu đại não phải đến bán cầu tiểu não phải.
+Đáp án: B
+Giải thích: Cuống tiểu não giữa chứa các sợi cầu-tiểu não. Các sợi này xuất phát từ các nhân cầu, bắt chéo đường giữa, và đi vào bán cầu tiểu não bên đối diện. Do đó, cuống tiểu não giữa bên phải chứa các sợi từ các nhân cầu bên trái đi đến bán cầu tiểu não bên phải.
+Câu 53: Các sợi mái-tiểu não, mang thông tin thị giác và thính giác từ mái trung não, đi vào tiểu não qua cuống nào?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Không xác định được
+Đáp án: A
+Giải thích: Các sợi mái-tiểu não là một thành phần sợi đến của cuống tiểu não trên. Các sợi này truyền thông tin xử lý từ các gò trên (thị giác) và gò dưới (thính giác) đến tiểu não, giúp phối hợp các vận động của đầu và mắt theo kích thích nghe-nhìn.
+Câu 54: Các sợi đến tiểu não từ vết lục đi vào qua cuống nào?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Không xác định được
+Đáp án: A
+Giải thích: Các sợi đến tiểu não từ vết lục như là một thành phần của cuống tiểu não trên. Vết lục là nguồn cung cấp noradrenaline chính cho não bộ, có vai trò trong sự chú ý và cảnh giác.
+Câu 55: Các sợi tiền đình-tiểu não, xuất phát từ thần kinh và các nhân tiền đình, đi vào tiểu não qua cuống nào?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Cả cuống trên và dưới
+Đáp án: C
+Giải thích: Các sợi mang thông tin về thăng bằng và vị trí đầu từ bộ máy tiền đình đi vào tiểu não (chủ yếu là thùy nhung cục) thông qua cuống tiểu não dưới.
+Câu 56: Cuống tiểu não nào chủ yếu bao gồm các sợi đi tới tiểu não?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Cả cuống giữa và dưới
+Đáp án: D
+Giải thích: Cả cuống tiểu não giữa và dưới đều chủ yếu là đường vào. Cuống giữa chỉ chứa sợi đến (cầu-tiểu não). Cuống dưới cũng chủ yếu là sợi đến (trám-tiểu não, tủy-tiểu não sau, tiền đình-tiểu não...) mặc dù có chứa một số ít sợi đi. Ngược lại, cuống trên chủ yếu là đường ra.
+Câu 57: Các sợi tiểu não-lưới đi từ tiểu não đến cấu tạo lưới của hành não và cầu não qua cuống nào?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Không đi qua cuống
+Đáp án: C
+Giải thích: Các sợi tiểu não-lưới được liệt kê là một thành phần sợi đi của cuống tiểu não dưới, cùng với các sợi tiểu não-tiền đình.
+Câu 58: Các sợi tiểu não-nhân đỏ xuất phát từ nhân nào và đi ra qua cuống nào?
+A. Nhân răng, cuống trên
+B. Nhân xen, cuống trên
+C. Nhân nóc, cuống dưới
+D. Nhân răng, cuống dưới
+Đáp án: B
+Giải thích: Các sợi đi đến nhân đỏ (đường tiểu não-đỏ) xuất phát từ nhân xen và là một thành phần sợi đi chính của cuống tiểu não trên.
+Câu 59: Sợi từ các nhân của hành não (nhân cung, nhân cảm giác thần kinh V) đi vào tiểu não qua cuống nào?
+A. Cuống tiểu não trên
+B. Cuống tiểu não giữa
+C. Cuống tiểu não dưới
+D. Không xác định
+Đáp án: C
+Giải thích: Các sợi từ các nhân của hành não, như nhân cung và nhân cảm giác thần kinh V, là một trong những thành phần sợi đến của cuống tiểu não dưới.
+Câu 60: Toàn bộ chất trắng của tiểu não, bao gồm các sợi đến và đi của vỏ và các nhân, đều đi qua và tạo nên cấu trúc nào?
+A. Các lá tiểu não
+B. Các nhân tiểu não
+C. Các cuống tiểu não
+D. Vỏ tiểu não
+Đáp án: C
+Giải thích: Các cuống tiểu não chính là các "cửa ngõ" của tiểu não, là những bó chất trắng khổng lồ tập hợp tất cả các đường dẫn truyền thần kinh đi vào và đi ra khỏi tiểu não, kết nối nó với thân não và các cấu trúc khác.
+ 
+Phần III: Giải phẫu Chức năng và Phân vùng 
+Tiêu chí
+Tiền đình - tiểu não 
+Tủy - tiểu não 
+Cầu - tiểu não 
+Tương ứng P.S.L.
+Tiểu não cổ 
+Cựu tiểu não 
+Tân tiểu não 
+Cấu trúc giải phẫu
+Thùy nhung cục
+Nhộng và vùng cạnh nhộng
+Phần bên của các bán cầu
+Nhân sâu liên quan
+Nhân nóc 
+Nhân xen 
+Nhân răng 
+Đường vào chính
+Thần kinh và nhân tiền đình (qua cuống dưới)
+Dải tủy-tiểu não, chêm-tiểu não (qua cuống dưới & trên)
+Nhân cầu đối bên (qua cuống giữa)
+Đường ra chính
+Các nhân tiền đình, cấu tạo lưới (qua cuống dưới)
+Nhân đỏ, cấu tạo lưới, đồi thị (qua cuống trên)
+Đồi thị (nhân bụng bên), rồi đến vỏ não vận động (qua cuống trên)
+Chức năng chính
+Điều hòa thăng bằng, trương lực cơ trục, vận nhãn
+Điều phối vận động đang diễn ra (hiệp đồng), điều chỉnh trương lực cơ các chi (so sánh và sửa lỗi)
+Lập kế hoạch, khởi động và lập trình các vận động tự ý phức tạp
+Hội chứng lâm sàng
+Mất thăng bằng thân mình (lão đảo), giật nhãn cầu
+Dáng đi mất điều hòa (nếu tổn thương nhộng)
+Mất điều hòa các chi, run chủ ý, rối tầm, rối động kế (cùng bên)
+ 
+Mục 3.1: Tương quan Phân chia theo Phát sinh loài và Chức năng
+Câu 61: Theo phân loại chức năng, thùy nhung cục được gọi là gì?
+A. Tiền đình-tiểu não
+B. Tủy-tiểu não
+C. Cầu-tiểu não
+D. Tân tiểu não
+Đáp án: A
+Giải thích: Thùy nhung cục nhận phần lớn thông tin đầu vào từ hệ thống tiền đình (thần kinh và nhân tiền đình), do đó về mặt chức năng nó được gọi là tiền đình-tiểu não. Nó tương đương với tiểu não cổ về mặt phát sinh loài.
+Câu 62: Nhộng và các vùng cạnh nhộng (trừ nhộng trên của thùy sau) tạo thành phân khu chức năng nào?
+A. Tiền đình-tiểu não
+B. Tủy-tiểu não
+C. Cầu-tiểu não
+D. Tiểu não cổ
+Đáp án: B
+Giải thích: Phân khu chức năng này được gọi là tủy-tiểu não vì nó nhận đầu vào chủ yếu từ tủy sống (qua các dải tủy-tiểu não), mang thông tin cảm giác bản thể. Nó gần tương đương với cựu tiểu não.
+Câu 63: Phần bên của các bán cầu tiểu não và nhộng trên của thùy sau tạo thành phân khu chức năng nào?
+A. Tiền đình-tiểu não
+B. Tủy-tiểu não
+C. Cầu-tiểu não
+D. Cựu tiểu não
+Đáp án: C
+Giải thích: Phân khu này được gọi là cầu-tiểu não vì nó nhận đầu vào khổng lồ từ các nhân cầu ở cầu não đối bên. Nó gần tương đương với tân tiểu não, phần phát triển mạnh nhất ở động vật có vú và người.
+Câu 64: Sự phân chia tiểu não thành các vùng chức năng (Tiền đình-, Tủy-, Cầu-tiểu não) được dựa trên nguồn gốc của loại sợi đến nào?
+A. Sợi leo
+B. Sợi rêu
+C. Sợi song song
+D. Sợi trục tế bào Purkinje
+Đáp án: B
+Giải thích: Sự phân chia chức năng này dựa trên nguồn gốc của các sợi rêu đi đến các vùng khác nhau của vỏ tiểu não. Ví dụ, vùng nhận sợi rêu từ nhân tiền đình được gọi là tiền đình-tiểu não. Sợi leo không được dùng làm căn cứ vì chúng đi đến tất cả các phần của vỏ tiểu não.
+Câu 65: Tiểu não cổ là thành phần duy nhất có ở loài nào?
+A. Chim và bò sát
+B. Lưỡng cư bậc cao
+C. Cá và lưỡng cư bậc thấp
+D. Chỉ có ở người
+Đáp án: C
+Giải thích: Tiểu não cổ là phần nguyên thủy nhất của tiểu não, liên quan đến chức năng thăng bằng cơ bản. Nó là thành phần duy nhất có ở các loài động vật bậc thấp như cá. Điều này cho thấy chức năng kiểm soát thăng bằng là chức năng cổ xưa và nền tảng nhất của tiểu não.
+Câu 66: Tân tiểu não phát triển lớn nhất ở loài nào?
+A. Bò sát
+B. Chim
+C. Cá
+D. Người và các loài có vú
+Đáp án: D
+Giải thích: Tân tiểu não, tương ứng với cầu-tiểu não, chỉ được thấy ở các loài có vú và đạt kích thước cực đại ở người. Sự phát triển bùng nổ của nó song hành với sự phát triển của vỏ đại não, phản ánh vai trò quan trọng trong việc lập kế hoạch và thực hiện các kỹ năng vận động phức tạp, tinh vi.
+Câu 67: Cựu tiểu não có mặt ở các loài nào?
+A. Chỉ ở cá
+B. Lưỡng cư bậc cao, bò sát và chim
+C. Chỉ ở các loài có vú
+D. Tất cả các loài động vật
+Đáp án: B
+Giải thích: Cựu tiểu não, tương ứng với tủy-tiểu não, xuất hiện ở các loài lưỡng cư bậc cao và phát triển lớn hơn ở bò sát và chim. Nó liên quan đến việc điều chỉnh tư thế và sự phối hợp vận động của các chi, một bước tiến hóa so với việc chỉ kiểm soát thăng bằng.
+Câu 68: Vùng vỏ não nào có sự gối lên nhau của các sợi thuộc tủy-tiểu não và cầu-tiểu não?
+A. Thùy nhung cục
+B. Phần trung tâm của nhộng
+C. Phần bên của bán cầu
+D. Vùng cận nhộng
+Đáp án: D
+Giải thích: Có sự gối lên nhau của các vùng chức năng. Cụ thể, vùng cận nhộng nhận các sợi đến thuộc cả hệ thống tủy-tiểu não và cầu-tiểu não, cho thấy nó có thể là một vùng tích hợp thông tin từ cả hai hệ thống.
+Câu 69: Phân khu chức năng nào của tiểu não liên quan chặt chẽ nhất đến nhân răng?
+A. Tiền đình-tiểu não
+B. Tủy-tiểu não
+C. Cầu-tiểu não
+D. Tiểu não cổ
+Đáp án: C
+Giải thích: Có một sự tương ứng chặt chẽ giữa các phân khu chức năng của vỏ và các nhân sâu mà chúng phóng chiếu tới. Vỏ của cầu-tiểu não (phần bên của bán cầu) phóng chiếu đến nhân răng. Đây là con đường đầu ra của tân tiểu não.
+Câu 70: Phân khu chức năng nào của tiểu não liên quan chặt chẽ nhất đến nhân nóc?
+A. Tiền đình-tiểu não
+B. Tủy-tiểu não
+C. Cầu-tiểu não
+D. Tân tiểu não
+Đáp án: A
+Giải thích: Vỏ của tiền đình-tiểu não (thùy nhung cục) và phần giữa của nhộng (thuộc tủy-tiểu não) phóng chiếu đến nhân nóc. Do đó, nhân nóc là nhân sâu chính của tiểu não cổ và phần giữa của tiểu não cũ.
+Mục 3.2: Chức năng các Vùng và Vòng Lặp Thần kinh
+Câu 71: Chức năng chính của Tiền đình-tiểu não là gì?
+A. Lập kế hoạch vận động tự ý.
+B. Điều chỉnh trương lực cơ đáp ứng với kích thích tiền đình và duy trì thăng bằng.
+C. Học các kỹ năng vận động mới.
+D. So sánh ý định vận động và vận động thực tế.
+Đáp án: B
+Giải thích: Tiền đình-tiểu não nhận thông tin trực tiếp từ hệ thống tiền đình. Chức năng của nó là sử dụng thông tin này để điều chỉnh trương lực các cơ trục (cơ thân mình) nhằm duy trì thăng bằng và phối hợp các cử động của mắt với cử động của đầu (phản xạ tiền đình-mắt).
+Câu 72: Chức năng chính của Tủy-tiểu não là gì?
+A. Khởi động các vận động.
+B. Kiểm soát trương lực cơ, hiệp đồng co cơ trong khi vận động đang diễn ra.
+C. Chỉ liên quan đến vận động của mắt.
+D. Lưu giữ trí nhớ vận động.
+Đáp án: B
+Giải thích: Tủy-tiểu não nhận thông tin về trạng thái của các cơ và khớp từ tủy sống (cảm giác bản thể) và một bản sao của lệnh vận động từ vỏ não. Nó so sánh "lệnh" với "kết quả thực tế" và gửi tín hiệu điều chỉnh để đảm bảo vận động được thực hiện một cách trơn tru, chính xác và phối hợp (hiệp đồng). Nó hoạt động như một bộ điều khiển và sửa lỗi theo thời gian thực.
+Câu 73: Chức năng chính của Cầu-tiểu não là gì?
+A. Điều chỉnh thăng bằng.
+B. Phản xạ tủy sống.
+C. Lập kế hoạch và lập trình cho các vận động tự ý, đặc biệt là các kỹ năng phức tạp.
+D. Chỉ nhận cảm giác đau và nhiệt.
+Đáp án: C
+Giải thích: Cầu-tiểu não tham gia vào giai đoạn trước khi vận động diễn ra. Nó nhận thông tin về "ý định" vận động từ các vùng vỏ não liên hợp (vùng trán, đỉnh, thái dương) thông qua các nhân cầu. Sau đó, nó xử lý thông tin này và gửi ngược trở lại vỏ não vận động (qua đồi thị) để giúp lập kế hoạch, xác định trình tự, thời gian và lực co cơ cho một cử động phức tạp, đã được học.
+Câu 74: Tiền đình-tiểu não ảnh hưởng lên các nơron vận động chủ yếu thông qua các đường dẫn truyền nào?
+A. Dải vỏ-tủy
+B. Dải tiền đình-tủy, bó dọc giữa, và các sợi lưới-tủy
+C. Chỉ có dải đỏ-gai
+D. Đường tiểu não-đồi thị-vỏ não
+Đáp án: B
+Giải thích: Tiền đình-tiểu não tác động lên các nơron vận động ở tủy sống và thân não một cách nhanh chóng thông qua các đường ngoại tháp. Nó phóng chiếu đến các nhân tiền đình, từ đó xuất phát dải tiền đình-tủy (kiểm soát cơ duỗi để giữ thăng bằng). Nó cũng tác động lên các nhân vận nhãn qua bó dọc giữa và lên các cơ khác qua cấu tạo lưới và dải lưới-tủy.
+Câu 75: Vòng lặp thần kinh của Cầu-tiểu não (Vỏ đại não → Nhân cầu → Tiểu não → Đồi thị → Vỏ đại não) có vai trò gì trong kiểm soát vận động?
+A. Một vòng lặp phản xạ nhanh để đáp ứng với kích thích.
+B. Một vòng lặp phản hồi để sửa lỗi vận động đang diễn ra.
+C. Một vòng lặp nuôi dưỡng cho các nơron.
+D. Một vòng lặp tiến tới (feed-forward) để lập kế hoạch và lập trình vận động.
+Đáp án: D
+Giải thích: Vòng lặp này không chờ đợi phản hồi cảm giác từ ngoại vi. Nó hoạt động dựa trên "ý định" vận động được hình thành ở vỏ đại não. Tiểu não sử dụng thông tin này để xây dựng một "chương trình vận động" tối ưu và gửi ngược lại cho vỏ não vận động để thực thi. Đây là một cơ chế điều khiển tiến tới, giúp các vận động nhanh và phức tạp có thể diễn ra một cách trơn tru mà không cần chờ sửa lỗi.
+Câu 76: Tủy-tiểu não ảnh hưởng lên hệ cơ bám xương cùng bên bằng cách tác động lên loại nơron vận động nào?
+A. Chỉ nơron vận động alpha
+B. Chỉ nơron vận động gamma
+C. Cả nơron vận động alpha và gamma
+D. Chỉ các nơron liên hợp ở tủy sống
+Đáp án: C
+Giải thích: Tủy-tiểu não có khả năng điều chỉnh hoạt động của cả nơron vận động alpha (gây co cơ chính) và nơron vận động gamma (điều chỉnh độ nhạy của thoi cơ). Việc kiểm soát đồng thời cả hai hệ thống này cho phép tiểu não điều chỉnh một cách tinh vi cả lực co cơ và trương lực cơ.
+Câu 77: Thông tin mà các sợi cầu-tiểu não đưa đến tiểu não là về vấn đề gì?
+A. Thông tin cảm giác bản thể từ các chi.
+B. Thông tin về thăng bằng từ tai trong.
+C. Thông tin về các vận động tự ý dự kiến sẽ diễn ra hoặc đang diễn ra.
+D. Thông tin về thị giác và thính giác.
+Đáp án: C
+Giải thích: Các sợi cầu-tiểu não là con đường truyền một bản sao của kế hoạch vận động từ vỏ đại não đến tiểu não. Chúng mang thông tin về những gì vỏ não "muốn" làm, cho phép cầu-tiểu não tham gia vào việc lập trình và chuẩn bị cho vận động đó.
+Câu 78: Nhân sâu nào là trạm ra chính cho Tủy-tiểu não?
+A. Nhân nóc
+B. Nhân xen
+C. Nhân răng
+D. Cả ba nhân
+Đáp án: B
+Giải thích: Vỏ của tủy-tiểu não (nhộng và vùng cạnh nhộng) phóng chiếu chủ yếu đến nhân xen (nhân cầu và nhân nút). Từ đó, các tín hiệu điều chỉnh được gửi đến nhân đỏ và vỏ não vận động (qua đồi thị) để ảnh hưởng đến việc thực hiện vận động.
+Câu 79: Ngoài thông tin cảm giác bản thể, Tủy-tiểu não còn tiếp nhận các loại thông tin cảm giác nào khác?
+A. Chỉ có thông tin tiền đình.
+B. Chỉ có thông tin từ vỏ não.
+C. Thông tin thị giác và thính giác.
+D. Chỉ có thông tin xúc giác.
+Đáp án: C
+Giải thích: Tủy-tiểu não là một trung tâm tích hợp đa giác quan. Ngoài thông tin cảm giác thân thể, nó còn nhận thông tin thị giác và thính giác từ mái trung não (qua các sợi mái-tiểu não). Điều này cho phép nó điều chỉnh tư thế và vận động cho phù hợp với môi trường xung quanh.
+Câu 80: Một số nhân cầu nhận sợi đến từ gò trên và chuyển tiếp thông tin tới tiểu não để sử dụng trong việc kiểm soát loại vận động nào?
+A. Vận động nuốt
+B. Vận động phát âm
+C. Các vận động có hướng dẫn của mắt
+D. Các vận động hô hấp
+Đáp án: C
+Giải thích: Gò trên là một trung tâm quan trọng trong việc điều khiển các cử động mắt có chủ đích (ví dụ: liếc mắt nhanh về phía một mục tiêu thị giác). Việc nó gửi thông tin đến tiểu não qua các nhân cầu cho thấy tiểu não cũng tham gia vào việc điều phối và đảm bảo sự chính xác của các vận động mắt này.
+ 
+Phần IV: Tích hợp Giải phẫu và Ứng dụng Lâm sàng 
+Mục 4.1: Hội chứng Tổn thương Đường giữa (Hội chứng Tiểu não cổ/Cựu tiểu não)
+Câu 81: (Ca lâm sàng) Một bệnh nhân nam 60 tuổi, có tiền sử nghiện rượu nặng, đến khám vì đi lại rất khó khăn, "lảo đảo như người say rượu" ngay cả khi không uống rượu. Bệnh nhân đứng không vững, có xu hướng ngã ra sau. Tuy nhiên, khi ngồi yên, bệnh nhân có thể thực hiện động tác ngón tay chỉ mũi và gót chân trượt xương chày tương đối chính xác. Tổn thương có khả năng nhất nằm ở đâu?
+A. Bán cầu tiểu não hai bên
+B. Nhộng tiểu não
+C. Cuống tiểu não giữa
+D. Vỏ não vận động
+Đáp án: B
+Giải thích: Đây là một bức tranh lâm sàng kinh điển của hội chứng tổn thương đường giữa tiểu não, cụ thể là thoái hóa nhộng tiểu não do rượu. Các triệu chứng chủ yếu ảnh hưởng đến thân mình và dáng đi (mất điều hòa thân mình, lão đảo), trong khi các vận động của chi (do bán cầu tiểu não kiểm soát) lại tương đối được bảo tồn. Nhộng tiểu não (thuộc tủy-tiểu não và tiền đình-tiểu não) có chức năng chính là kiểm soát các cơ trục và duy trì thăng bằng.
+Câu 82: Dáng đi mất điều hòa, lão đảo mất vững, và đung đưa từ bên này sang bên kia là các triệu chứng đặc trưng của tổn thương vùng nào của tiểu não?
+A. Vùng giữa (nhộng và cận nhộng)
+B. Các bán cầu
+C. Các nhân sâu
+D. Các cuống tiểu não
+Đáp án: A
+Giải thích: Các triệu chứng này được gọi chung là mất điều hòa thân mình. Chúng phản ánh sự rối loạn chức năng của tiền đình-tiểu não và phần giữa của tủy-tiểu não (tức là nhộng), những cấu trúc chịu trách nhiệm chính cho việc duy trì thăng bằng và tư thế của thân mình.
+Câu 83: (Ca lâm sàng) Một bé trai 5 tuổi được đưa đến bệnh viện vì đau đầu, nôn mửa và đi lại loạng choạng. Chụp MRI sọ não phát hiện một khối u ở đường giữa của hố sọ sau, chèn ép vào não thất IV. Loại u này có khả năng nhất là u nguyên bào tủy. Triệu chứng mất điều hòa của bệnh nhi là do khối u chèn ép vào cấu trúc nào?
+A. Bán cầu tiểu não trái
+B. Bán cầu tiểu não phải
+C. Nhộng tiểu não
+D. Cầu não
+Đáp án: C
+Giải thích: U nguyên bào tủy là loại u não ác tính phổ biến nhất ở trẻ em và thường xuất phát từ nóc não thất IV, tức là ở ngay đường giữa của tiểu não. Do đó, nó thường gây ra các triệu chứng của hội chứng tổn thương đường giữa từ rất sớm, bao gồm mất điều hòa thân mình (đi loạng choạng) do chèn ép vào nhộng tiểu não.
+Câu 84: Giật nhãn cầu trong hội chứng tiểu não là do sự gián đoạn các kết nối của nhộng với các nhân vận động nhãn cầu thông qua các cấu trúc nào?
+A. Đồi thị và vỏ não thị giác
+B. Các nhân tiền đình và cấu tạo lưới
+C. Nhân đỏ và nhân trám dưới
+D. Các nhân cầu và vỏ não vận động
+Đáp án: B
+Giải thích: Tiểu não (đặc biệt là nhộng và thùy nhung cục) kiểm soát sự ổn định của ánh nhìn và phối hợp cử động mắt thông qua các đường nối với phức hợp nhân tiền đình và cấu tạo lưới. Các cấu trúc này sau đó sẽ ảnh hưởng đến các nhân thần kinh vận nhãn (III, IV, VI). Tổn thương các đường nối này gây ra các cử động mắt dao động, không tự chủ gọi là giật nhãn cầu.
+Câu 85: Tổn thương riêng lẻ thùy nhung cục sẽ gây ra một hội chứng lâm sàng rất giống với tổn thương ở hệ thống nào?
+A. Hệ thống thị giác
+B. Hệ thống thính giác
+C. Hệ thống tiền đình
+D. Hệ thống cảm giác bản thể
+Đáp án: C
+Giải thích: Thùy nhung cục chính là tiền đình-tiểu não. Nó nhận thông tin gần như độc quyền từ hệ thống tiền đình và có chức năng điều chỉnh thăng bằng và vận nhãn. Do đó, tổn thương thùy nhung cục sẽ gây ra các triệu chứng như chóng mặt, mất thăng bằng, và giật nhãn cầu, rất khó phân biệt với một tổn thương ở tai trong hoặc dây thần kinh tiền đình.
+Câu 86: Nguyên nhân phổ biến gây tổn thương vùng giữa tiểu não ở người lớn là gì?
+A. Nhồi máu động mạch tiểu não trên
+B. Khối u nguyên bào tủy
+C. Thoái hóa nhộng tiểu não do nghiện rượu
+D. Bệnh xơ cứng rải rác
+Đáp án: C
+Giải thích: Hai nguyên nhân điển hình cho tổn thương vùng giữa tiểu não: khối u (thường ở trẻ em) và thoái hóa nhộng tiểu não do nghiện rượu ở người lớn. Tế bào Purkinje ở phần trước của nhộng đặc biệt nhạy cảm với độc tính của rượu.
+Câu 87: (Ca lâm sàng) Một bệnh nhân có tổn thương vùng giữa tiểu não thường có dáng đi "chân đế rộng" (đi hai chân dang rộng). Mục đích của việc này là gì?
+A. Để giảm đau ở chân.
+B. Để tăng diện tích mặt phẳng chống đỡ, bù trừ cho sự mất thăng bằng.
+C. Do co cứng các cơ khép.
+D. Là một biểu hiện của run chủ ý ở chân.
+Đáp án: B
+Giải thích: Dáng đi chân đế rộng là một cơ chế bù trừ mang tính bản năng. Khi hệ thống kiểm soát thăng bằng trung tâm (nhộng tiểu não) bị tổn thương, bệnh nhân cảm thấy cực kỳ mất vững. Bằng cách dang rộng hai chân, họ làm tăng diện tích của mặt phẳng chống đỡ, giúp cơ thể ổn định hơn về mặt cơ học và giảm nguy cơ bị ngã.
+Câu 88: Mất điều hòa thân mình khác với mất điều hòa các chi ở chỗ nào?
+A. Mất điều hòa thân mình ảnh hưởng đến dáng đi và tư thế, trong khi mất điều hòa các chi ảnh hưởng đến các động tác chính xác của tay và chân.
+B. Mất điều hòa thân mình do tổn thương bán cầu, mất điều hòa các chi do tổn thương nhộng.
+C. Mất điều hòa thân mình luôn kèm theo giật nhãn cầu, còn mất điều hòa các chi thì không.
+D. Không có sự khác biệt rõ ràng giữa hai loại.
+Đáp án: A
+Giải thích: Đây là sự phân biệt lâm sàng cốt lõi. Mất điều hòa thân mình (do tổn thương đường giữa) biểu hiện bằng sự mất thăng bằng khi đứng và đi. Mất điều hòa các chi (do tổn thương bán cầu) biểu hiện bằng sự vụng về, run, và sai tầm khi thực hiện các động tác có chủ đích bằng tay hoặc chân (ví dụ: viết, cài cúc áo, chỉ vào một vật).
+Câu 89: Tổn thương vùng giữa tiểu não sẽ ảnh hưởng đến chức năng của những phân khu chức năng nào?
+A. Chỉ Cầu-tiểu não
+B. Chỉ Tiền đình-tiểu não
+C. Tiền đình-tiểu não và Tủy-tiểu não
+D. Tủy-tiểu não và Cầu-tiểu não
+Đáp án: C
+Giải thích: Vùng giữa tiểu não bao gồm thùy nhung cục (Tiền đình-tiểu não) và nhộng (phần chính của Tủy-tiểu não). Do đó, tổn thương vùng này sẽ gây ra các triệu chứng của cả hai hội chứng: mất thăng bằng (rối loạn chức năng Tiền đình-tiểu não) và dáng đi mất điều hòa (rối loạn chức năng Tủy-tiểu não).
+Câu 90: Một khối u chèn ép vào nhân nóc hai bên sẽ gây ra triệu chứng lâm sàng nổi bật nào?
+A. Run chủ ý ở hai tay.
+B. Mất khả năng lập kế hoạch vận động.
+C. Mất thăng bằng thân mình nghiêm trọng.
+D. Mất cảm giác ở nửa người.
+Đáp án: C
+Giải thích: Nhân nóc là nhân sâu liên quan đến Tiền đình-tiểu não và phần giữa của Tủy-tiểu não. Nó là trạm ra chính cho các tín hiệu kiểm soát thăng bằng và tư thế thân mình. Do đó, tổn thương nhân nóc sẽ gây ra hội chứng mất điều hòa thân mình rất nặng nề.
+Mục 4.2: Hội chứng Tổn thương Bán cầu (Hội chứng Tân tiểu não)
+Câu 91: (Ca lâm sàng) Một bệnh nhân nam 55 tuổi đột ngột nói khó, chóng mặt và đi lại khó khăn. Khám thần kinh thấy bệnh nhân có dấu hiệu run tay phải khi cố gắng cầm một cốc nước, và khi thực hiện nghiệm pháp ngón tay chỉ mũi, ngón tay của bệnh nhân liên tục đi quá đích hoặc chưa tới đích ở bên phải. Bệnh nhân cũng không thể sấp ngửa bàn tay phải một cách nhanh chóng. Các triệu chứng này gợi ý tổn thương ở đâu?
+A. Bán cầu tiểu não phải
+B. Bán cầu tiểu não trái
+C. Nhộng tiểu não
+D. Thân não
+Đáp án: A
+Giải thích: Đây là một bộ ba triệu chứng kinh điển của hội chứng tổn thương bán cầu tiểu não (hội chứng tân tiểu não): run chủ ý, rối tầm, và rối động kế. Một nguyên tắc vàng trong thần kinh học là tiểu não kiểm soát vận động ở cùng bên cơ thể. Do đó, các triệu chứng ở bên phải gợi ý tổn thương ở bán cầu tiểu não phải.
+Câu 92: Nguyên tắc "tiểu não kiểm soát vận động cùng bên" được giải thích bởi cơ chế nào?
+A. Các đường dẫn truyền của tiểu não không bắt chéo.
+B. Các đường dẫn truyền của tiểu não bắt chéo một lần.
+C. Các đường dẫn truyền chính của tiểu não bắt chéo hai lần (bắt chéo kép).
+D. Do tiểu não chỉ nhận thông tin từ cùng một bên cơ thể.
+Đáp án: C
+Giải thích: Đây là một điểm mấu chốt. Vòng lặp chính của tân tiểu não là: Vỏ đại não trái → Nhân cầu trái → (bắt chéo lần 1) → Bán cầu tiểu não phải → Nhân răng phải → Cuống tiểu não trên phải → (bắt chéo lần 2) → Đồi thị trái → Vỏ đại não trái. Kết quả của hai lần bắt chéo này là bán cầu tiểu não phải cuối cùng lại ảnh hưởng đến vỏ đại não trái, mà vỏ đại não trái lại kiểm soát nửa người bên phải. Do đó, bán cầu tiểu não phải kiểm soát vận động bên phải.
+Câu 93: Dấu hiệu một bệnh nhân không thể thực hiện các động tác đối nghịch lặp đi lặp lại một cách nhanh chóng và nhịp nhàng (ví dụ: sấp-ngửa bàn tay) được gọi là gì?
+A. Rối tầm 
+B. Run chủ ý 
+C. Rối động kế 
+D. Mất điều hòa 
+Đáp án: C
+Giải thích: Rối động kế là một dấu hiệu đặc trưng của tổn thương bán cầu tiểu não. Nó phản ánh sự mất khả năng định thời và phối hợp nhịp nhàng giữa các nhóm cơ đồng vận và đối vận, vốn là một chức năng quan trọng của tân tiểu não.
+Câu 94: Khi thực hiện nghiệm pháp ngón tay chỉ mũi, ngón tay của bệnh nhân đi quá đích. Dấu hiệu này được gọi là gì?
+A. Quá tầm, một dạng của rối tầm.
+B. Run chủ ý.
+C. Rối động kế.
+D. Mất hiệp đồng vận động.
+Đáp án: A
+Giải thích: Rối tầm là mất khả năng đánh giá chính xác khoảng cách và phạm vi của một cử động. Nó có thể biểu hiện dưới dạng quá tầm (đi quá đích) hoặc thiếu tầm (không tới đích). Đây là hậu quả của việc tiểu não không thể lập trình chính xác lực và thời gian co cơ.
+Câu 95: Run chủ ý có đặc điểm nào sau đây?
+A. Run xuất hiện khi nghỉ ngơi và biến mất khi vận động.
+B. Run có biên độ lớn, xuất hiện khi thực hiện một cử động có chủ đích và tăng lên khi gần đến đích.
+C. Run có tần số cao, biên độ nhỏ, xuất hiện khi duy trì một tư thế.
+D. Run liên tục cả khi nghỉ và khi vận động.
+Đáp án: B
+Giải thích: Run chủ ý là dấu hiệu đặc trưng của tổn thương tiểu não, trái ngược với run khi nghỉ của bệnh Parkinson. Nó vắng mặt khi cơ thể nghỉ ngơi nhưng xuất hiện và tăng dần biên độ khi bệnh nhân cố gắng thực hiện một động tác chính xác. Điều này được cho là do sự thất bại của cơ chế sửa lỗi theo thời gian thực của tiểu não.
+Câu 96: Hội chứng tổn thương bán cầu tiểu não còn được gọi là hội chứng gì?
+A. Hội chứng tiểu não cổ
+B. Hội chứng cựu tiểu não
+C. Hội chứng tân tiểu não
+D. Hội chứng tiền đình
+Đáp án: C
+Giải thích: Bán cầu tiểu não về mặt chức năng là cầu-tiểu não, và về mặt phát sinh loài là tân tiểu não. Do đó, hội chứng lâm sàng do tổn thương bán cầu gây ra được gọi là hội chứng tân tiểu não.
+Câu 97: Tổn thương bán cầu tiểu não có thể do những nguyên nhân nào sau đây?
+A. Tổn thương vỏ bán cầu.
+B. Tổn thương các nhân sâu (đặc biệt là nhân răng).
+C. Tổn thương các sợi đi ra ở cuống tiểu não trên.
+D. Tất cả các nguyên nhân trên.
+Đáp án: D
+Giải thích: Hội chứng tân tiểu não có thể gây ra bởi bất kỳ tổn thương nào làm gián đoạn vòng lặp vỏ não-cầu não-tiểu não-đồi thị-vỏ não. Điều này bao gồm tổn thương trực tiếp tại vỏ bán cầu, tại trạm ra là nhân răng, hoặc tại đường ra là cuống tiểu não trên.
+Câu 98: Một tổn thương ở nhân răng bên trái sẽ gây ra các triệu chứng mất điều hòa ở bên nào của cơ thể?
+A. Bên phải
+B. Bên trái
+C. Cả hai bên
+D. Không gây mất điều hòa
+Đáp án: B
+Giải thích: Nhân răng là trạm ra của bán cầu tiểu não. Theo nguyên tắc kiểm soát cùng bên, một tổn thương ở nhân răng bên trái sẽ gây ra các triệu chứng (run chủ ý, rối tầm, rối động kế) ở các chi bên trái.
+Câu 99: Một bệnh nhân bị nhồi máu động mạch tiểu não trên (SCA) bên trái. Động mạch này cấp máu cho phần lớn bán cầu tiểu não và nhân răng. Bệnh nhân sẽ có khả năng biểu hiện triệu chứng nào sau đây?
+A. Mất điều hòa thân mình.
+B. Mất điều hòa các chi bên phải.
+C. Mất điều hòa các chi bên trái.
+D. Liệt nửa người bên phải.
+Đáp án: C
+Giải thích: Tắc động mạch tiểu não trên bên trái sẽ gây tổn thương bán cầu tiểu não và nhân răng bên trái. Theo nguyên tắc kiểm soát cùng bên, điều này sẽ dẫn đến hội chứng tân tiểu não ở các chi bên trái.
+Câu 100: (Ca lâm sàng) Một bệnh nhân sau chấn thương sọ não có tổn thương ở cuống tiểu não trên bên phải (trước khi bắt chéo). Khám lâm sàng sẽ phát hiện các dấu hiệu mất điều hòa ở đâu?
+A. Các chi bên phải.
+B. Các chi bên trái.
+C. Thân mình.
+D. Không có dấu hiệu mất điều hòa.
+Đáp án: A
+Giải thích: Cuống tiểu não trên là đường ra chính của bán cầu tiểu não cùng bên. Các sợi từ nhân răng và nhân xen bên phải đi ra qua cuống tiểu não trên bên phải. Nếu tổn thương xảy ra ở đây, trước khi các sợi này bắt chéo sang bên trái ở trung não, thì luồng thông tin điều chỉnh từ bán cầu tiểu não phải sẽ bị chặn lại. Kết quả là các triệu chứng mất điều hòa sẽ xuất hiện ở các chi bên phải, tức là cùng bên với tổn thương.
+    </script>
+    
+    <!-- CODE LOGIC REACT ỨNG DỤNG -->
+    <script type="text/babel">
+        const { useState, useEffect, useRef } = React;
+
+        function parseQuizData(text) {
+            const lines = text.split('\n').map(l => l.trim()).filter(l => l);
+            const questions = [];
+            let currentQ = null;
+            let currentOption = null;
+            let contextBuffer = [];
+
+            lines.forEach(line => {
+                const isOptionA = line.match(/^A[\.\)\:\-\/]\s*(.*)/i);
+                const isOptionB = line.match(/^B[\.\)\:\-\/]\s*(.*)/i);
+                const isOptionC = line.match(/^C[\.\)\:\-\/]\s*(.*)/i);
+                const isOptionD = line.match(/^D[\.\)\:\-\/]\s*(.*)/i);
+                const isOptionE = line.match(/^E[\.\)\:\-\/]\s*(.*)/i);
+                const isAnswer = line.match(/^Đáp án.*?\s*([A-E])/i);
+                const isQuestionHeader = line.match(/^(?:Câu|Question)\s*(\d+)[\.\:\-\)]?\s*(.*)/i);
+
+                if (isQuestionHeader && !isOptionA && !isOptionB && !isOptionC && !isOptionD && !isOptionE && !isAnswer) {
+                    if (currentQ) questions.push(currentQ);
+                    
+                    let id = isQuestionHeader[1];
+                    let textPart = isQuestionHeader[2] || '';
+                    if (contextBuffer.length > 0) {
+                        textPart = contextBuffer.join('\n') + '\n\n' + textPart;
+                        contextBuffer = [];
+                    }
+                    currentQ = { id: id, question: textPart, options: {}, answer: '', explanation: '' };
+                    currentOption = null;
+                } else if (isAnswer) {
+                    if (currentQ) {
+                        currentQ.answer = isAnswer[1].toUpperCase();
+                        currentOption = 'explanation'; 
+                    }
+                } else if (currentQ) {
+                    if (isOptionA) { currentQ.options['A'] = isOptionA[1].trim(); currentOption = 'A'; }
+                    else if (isOptionB) { currentQ.options['B'] = isOptionB[1].trim(); currentOption = 'B'; }
+                    else if (isOptionC) { currentQ.options['C'] = isOptionC[1].trim(); currentOption = 'C'; }
+                    else if (isOptionD) { currentQ.options['D'] = isOptionD[1].trim(); currentOption = 'D'; }
+                    else if (isOptionE) { currentQ.options['E'] = isOptionE[1].trim(); currentOption = 'E'; }
+                    else if (line.match(/^Giải thích/i)) {
+                        currentOption = 'explanation';
+                        currentQ.explanation = line.replace(/^Giải thích.*?\:\s*/i, '');
+                    }
+                    else {
+                        if (currentOption === 'explanation') {
+                            currentQ.explanation += (currentQ.explanation ? '\n' : '') + line;
+                        } else if (currentOption) {
+                            currentQ.options[currentOption] += ' ' + line;
+                        } else {
+                            currentQ.question += (currentQ.question ? '\n' : '') + line;
+                        }
+                    }
+                } else {
+                    if (line.match(/^(Tình huống|Case|Trường hợp)/i)) {
+                        contextBuffer.push(line);
+                    } else if (contextBuffer.length > 0 && !line.match(/^(CÂU HỎI TRẮC NGHIỆM|TEAMDRCAT|Tài liệu|Phần|Mục|Bảng)/i)) {
+                        contextBuffer.push(line);
+                    }
+                }
+            });
+            
+            if (currentQ) questions.push(currentQ);
+            return questions;
+        }
+
+        function App() {
+            const [appState, setAppState] = useState('intro');
+            const [questions, setQuestions] = useState([]);
+            const [currentIndex, setCurrentIndex] = useState(0);
+            const [answers, setAnswers] = useState({});
+            const [flagged, setFlagged] = useState(new Set());
+            const [timeRemaining, setTimeRemaining] = useState(90 * 60); 
+            const [showMatrix, setShowMatrix] = useState(false);
+            const [isPaused, setIsPaused] = useState(false);
+            
+            const scrollContainerRef = useRef(null);
+
+            useEffect(() => {
+                const rawData = document.getElementById('quizData').textContent || '';
+                setQuestions(parseQuizData(rawData));
+            }, []);
+
+            useEffect(() => {
+                if (appState === 'result' && scrollContainerRef.current) {
+                    scrollContainerRef.current.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+            }, [appState]);
+
+            useEffect(() => {
+                let timer;
+                if (appState === 'quiz' && !isPaused && timeRemaining > 0) {
+                    timer = setInterval(() => setTimeRemaining(p => p - 1), 1000);
+                } else if (timeRemaining <= 0 && appState === 'quiz') {
+                    setAppState('result');
+                }
+                return () => clearInterval(timer);
+            }, [appState, timeRemaining, isPaused]);
+
+            const formatTime = (seconds) => {
+                const h = Math.floor(seconds / 3600);
+                const m = Math.floor((seconds % 3600) / 60);
+                const s = seconds % 60;
+                if (h > 0) return `${h}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+                return `${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+            };
+
+            const startQuiz = () => {
+                setAppState('quiz');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(90 * 60);
+                setCurrentIndex(0);
+                setIsPaused(false);
+            };
+
+            const restartQuiz = () => {
+                setAppState('intro');
+                setAnswers({});
+                setFlagged(new Set());
+                setTimeRemaining(90 * 60);
+                setCurrentIndex(0);
+                setShowMatrix(false);
+                if (scrollContainerRef.current) {
+                    scrollContainerRef.current.scrollTo({ top: 0 });
+                }
+            };
+
+            const togglePause = () => { if (appState === 'quiz') setIsPaused(!isPaused); };
+
+            const handleSelectAnswer = (key) => {
+                if (answers[currentIndex] || appState !== 'quiz' || isPaused) return;
+                setAnswers(prev => ({ ...prev, [currentIndex]: key }));
+            };
+
+            const toggleFlag = () => {
+                const newFlagged = new Set(flagged);
+                if (newFlagged.has(currentIndex)) newFlagged.delete(currentIndex);
+                else newFlagged.add(currentIndex);
+                setFlagged(newFlagged);
+            };
+
+            const calculateScore = () => questions.reduce((acc, q, i) => (answers[i] === q.answer ? acc + 1 : acc), 0);
+
+            const getEncouragement = () => {
+                if(questions.length === 0) return null;
+                const score = calculateScore();
+                const percent = score / questions.length;
+                if (percent >= 0.9) return { title: "Thăng Bằng Hoàn Hảo!", text: "Xuất sắc! Kiến thức về cấu trúc và chức năng tiểu não của bạn rất vững chắc!", icon: "fa-scale-balanced", color: "text-emerald-700 bg-emerald-100 border-emerald-300" };
+                if (percent >= 0.7) return { title: "Điều Phối Tốt!", text: "Rất tốt! Khả năng ghi nhớ các thùy, khe và đường dẫn truyền rất ấn tượng. Hãy xem lại vài câu sai nhé.", icon: "fa-stethoscope", color: "text-blue-600 bg-blue-50 border-blue-200" };
+                if (percent >= 0.5) return { title: "Hơi Chệch Choạng!", text: "Các dải sợi và nhân tiểu não khá phức tạp. Hãy điều chỉnh lại thăng bằng và ôn tập thêm nhé!", icon: "fa-book-medical", color: "text-orange-500 bg-orange-50 border-orange-200" };
+                return { title: "Mất Điều Hòa Vận Động!", text: "Đừng nản chí! Hãy xem lại tài liệu để hiểu rõ hơn về các cấu trúc phức tạp này và làm lại bài nhé!", icon: "fa-notes-medical", color: "text-red-500 bg-red-50 border-red-200" };
+            };
+
+            if (appState === 'intro') {
+                return (
+                    <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-4">
+                        <div className="max-w-2xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden border border-slate-100">
+                            <div className="bg-emerald-600 p-10 flex flex-col items-center text-white text-center">
+                                <div className="bg-white/20 p-5 rounded-full mb-5 shadow-inner"><i className="fa-solid fa-scale-balanced text-5xl text-white"></i></div>
+                                <h1 className="text-3xl md:text-4xl font-extrabold uppercase tracking-tight mb-2">Giải Phẫu Tiểu Não</h1>
+                                <p className="text-emerald-100 text-lg font-medium opacity-90 tracking-wide">TÀI LIỆU ĐƯỢC BIÊN SOẠN BỞI TEAMDRCAT</p>
+                            </div>
+                            <div className="p-10">
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                                    <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-200 shadow-sm">
+                                        <div className="bg-emerald-100 p-3 rounded-xl text-emerald-600"><i className="fa-solid fa-list-check text-2xl"></i></div>
+                                        <div><p className="text-xs text-slate-500 font-bold uppercase">Tổng câu hỏi</p><p className="text-2xl font-black text-slate-800">{questions.length}</p></div>
+                                    </div>
+                                    <div className="flex items-center gap-4 bg-slate-50 p-5 rounded-2xl border border-slate-200 shadow-sm">
+                                        <div className="bg-orange-100 p-3 rounded-xl text-orange-600"><i className="fa-regular fa-clock text-2xl"></i></div>
+                                        <div><p className="text-xs text-slate-500 font-bold uppercase">Thời gian</p><p className="text-2xl font-black text-slate-800">90 Phút</p></div>
+                                    </div>
+                                </div>
+                                <div className="bg-emerald-50 rounded-2xl p-6 mb-10 border border-emerald-200 flex items-start gap-4 text-emerald-800">
+                                    <i className="fa-solid fa-circle-exclamation shrink-0 mt-1 text-xl"></i>
+                                    <div className="text-sm leading-relaxed">
+                                        <p className="font-bold mb-1">Hướng dẫn làm bài:</p>
+                                        <ul className="list-disc pl-5 space-y-1">
+                                            <li>Kết quả đúng/sai sẽ hiển thị <strong className="text-emerald-900">ngay lập tức</strong> khi chọn.</li>
+                                            <li>Khi đã chọn, bạn <strong className="text-emerald-900">không thể thay đổi</strong> đáp án của câu đó.</li>
+                                            <li>Sử dụng nút <strong className="text-emerald-900">Đánh dấu cờ</strong> để lưu lại những câu khó.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <button onClick={startQuiz} className="w-full bg-emerald-600 hover:bg-emerald-700 text-white text-xl font-bold py-5 rounded-2xl transition-all shadow-lg hover:shadow-emerald-600/40 flex items-center justify-center gap-3 uppercase tracking-wide">
+                                    <i className="fa-solid fa-play text-xl"></i> Bắt đầu làm bài
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                );
+            }
+
+            const currentQ = questions[currentIndex];
+            const hasAnsweredCurrent = !!answers[currentIndex];
+            const msg = getEncouragement();
+
+            return (
+                <div className="min-h-screen bg-slate-50 flex flex-col md:flex-row">
+                    {showMatrix && <div className="fixed inset-0 bg-slate-900/60 z-20 md:hidden backdrop-blur-sm" onClick={() => setShowMatrix(false)}></div>}
+                    
+                    <aside className={`fixed md:sticky top-0 right-0 h-screen w-[360px] md:w-[450px] bg-white border-l border-slate-200 z-30 flex flex-col transition-transform duration-300 ${showMatrix ? 'translate-x-0' : 'translate-x-full md:translate-x-0'} md:order-2 shadow-2xl md:shadow-none`}>
+                        <div className="p-6 border-b flex justify-between items-center bg-white sticky top-0">
+                            <h2 className="font-black text-slate-800 flex items-center gap-2 uppercase tracking-tighter text-lg"><i className="fa-solid fa-book-open text-xl text-emerald-600"></i> Danh sách câu hỏi</h2>
+                            <button className="md:hidden text-slate-400 p-2 bg-slate-100 rounded-full hover:bg-slate-200 transition-colors" onClick={() => setShowMatrix(false)}><i className="fa-solid fa-xmark text-xl"></i></button>
+                        </div>
+                        <div className="flex-1 overflow-y-auto p-6 custom-scrollbar grid grid-cols-6 gap-3 content-start">
+                            {questions.map((q, i) => {
+                                let style = "bg-slate-50 text-slate-400 border-slate-200";
+                                if (!!answers[i]) style = answers[i] === questions[i].answer ? "bg-emerald-100 text-emerald-700 border-emerald-300" : "bg-red-100 text-red-700 border-red-300";
+                                if (currentIndex === i && appState !== 'review') style += " ring-2 ring-emerald-500 ring-offset-2";
+                                if (flagged.has(i)) style += " !border-orange-400 !bg-orange-50 text-emerald-600";
+                                return (
+                                    <button key={i} onClick={() => { if (appState === 'review') { const target = document.getElementById(`review-q-${i}`); if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' }); } else { setCurrentIndex(i); } if(window.innerWidth < 768) setShowMatrix(false); }} className={`h-12 w-full rounded-xl text-sm font-extrabold border-2 transition-all relative flex items-center justify-center hover:brightness-95 ${style}`}>
+                                        {i + 1}
+                                        {flagged.has(i) && <div className="absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-orange-500 rounded-full border-2 border-white shadow-sm"></div>}
+                                    </button>
+                                );
+                            })}
+                        </div>
+                        <div className="p-6 border-t bg-slate-50">
+                            {appState === 'quiz' ? (
+                                <button onClick={() => setAppState('result')} className="w-full bg-emerald-700 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:bg-emerald-800 transition-colors"><i className="fa-solid fa-paper-plane text-lg"></i> Nộp bài</button>
+                            ) : appState === 'review' ? (
+                                <button onClick={() => setAppState('result')} className="w-full bg-emerald-700 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2 uppercase tracking-wider hover:bg-emerald-800 transition-colors"><i className="fa-solid fa-arrow-left text-lg"></i> Về bảng điểm</button>
+                            ) : (
+                                <button onClick={restartQuiz} className="w-full bg-emerald-600 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-emerald-700 transition-colors"><i className="fa-solid fa-rotate-right text-lg"></i> Làm lại từ đầu</button>
+                            )}
+                        </div>
+                    </aside>
+
+                    <main className="flex-1 flex flex-col h-screen md:order-1 overflow-hidden">
+                        <header className="bg-white border-b px-6 py-4 flex items-center justify-between sticky top-0 z-10 shadow-sm">
+                            <div className="flex items-center gap-4">
+                                <div className="w-12 h-12 bg-emerald-600 rounded-2xl flex items-center justify-center text-white shadow-lg shadow-emerald-200"><i className="fa-solid fa-scale-balanced text-2xl"></i></div>
+                                <div className="hidden sm:block"><h1 className="text-sm font-black text-slate-800 uppercase tracking-tight">Giải Phẫu Tiểu Não</h1><p className="text-[11px] text-slate-500 font-bold uppercase tracking-widest">Tài liệu bởi TeamDrCat</p></div>
+                            </div>
+                            <div className="flex items-center gap-4">
+                                {appState === 'quiz' && (
+                                    <React.Fragment>
+                                        <div className={`px-5 py-2.5 rounded-2xl font-mono text-xl font-black border-2 flex items-center gap-2 ${timeRemaining < 300 ? 'bg-red-50 border-red-200 text-red-600 animate-pulse' : 'bg-slate-50 border-slate-200 text-slate-700'}`}>
+                                            <i className="fa-regular fa-clock text-xl"></i> {formatTime(timeRemaining)}
+                                        </div>
+                                        <button onClick={togglePause} className="p-3 bg-slate-100 rounded-2xl hover:bg-slate-200 transition-colors text-emerald-600">
+                                            {isPaused ? <i className="fa-solid fa-play text-xl"></i> : <i className="fa-solid fa-pause text-xl"></i>}
+                                        </button>
+                                    </React.Fragment>
+                                )}
+                                {appState === 'review' && <div className="px-5 py-2.5 rounded-2xl font-bold bg-orange-100 text-orange-700 flex items-center gap-2"><i className="fa-solid fa-eye text-lg"></i> <span className="hidden sm:inline">Chế độ xem lại</span></div>}
+                                <button className="md:hidden bg-slate-100 text-emerald-600 px-4 py-3 font-bold rounded-2xl flex items-center gap-2" onClick={() => setShowMatrix(true)}><i className="fa-solid fa-bars text-lg"></i></button>
+                            </div>
+                        </header>
+
+                        <div ref={scrollContainerRef} className="flex-1 overflow-y-auto p-4 md:p-8 custom-scrollbar">
+                            <div className="max-w-4xl mx-auto w-full pb-8">
+                                {isPaused ? (
+                                    <div className="bg-white rounded-3xl p-16 text-center shadow-xl border border-slate-100 animate-in fade-in zoom-in duration-300 mt-10">
+                                        <div className="w-24 h-24 bg-emerald-50 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-8"><i className="fa-solid fa-pause text-5xl"></i></div>
+                                        <h2 className="text-3xl font-black text-slate-800 mb-4">Bài thi đang tạm dừng</h2>
+                                        <button onClick={togglePause} className="bg-emerald-600 text-white px-12 py-4 rounded-2xl font-bold text-xl shadow-lg shadow-emerald-200 hover:bg-emerald-700 transition-all">Tiếp tục ngay</button>
+                                    </div>
+                                ) : appState === 'result' ? (
+                                    <div className="space-y-8 animate-in slide-in-from-bottom-8 duration-500 mt-4">
+                                        <div className="bg-white p-10 md:p-12 rounded-[2rem] text-center shadow-xl border border-slate-100 relative overflow-hidden">
+                                            <div className="absolute top-0 left-0 w-full h-2 bg-emerald-500"></div>
+                                            <div className="w-24 h-24 bg-emerald-500 text-white rounded-full flex items-center justify-center text-5xl mx-auto mb-6 shadow-lg border-4 border-emerald-50"><i className="fa-solid fa-shield-halved text-4xl"></i></div>
+                                            <h2 className="text-3xl font-black text-slate-800 mb-6">Hoàn thành bài test!</h2>
+                                            {msg && <div className={`p-6 rounded-2xl border mb-8 flex flex-col items-center gap-2 ${msg.color}`}><i className={`fa-solid ${msg.icon} text-4xl mb-1 opacity-80`}></i><h3 className="text-xl font-black uppercase tracking-wide">{msg.title}</h3><p className="text-base font-medium opacity-90 max-w-lg">{msg.text}</p></div>}
+                                            <div className="flex flex-col items-center gap-1 mb-8"><div className="flex items-baseline gap-2"><span className="text-7xl font-black text-slate-900 tracking-tighter">{calculateScore()}</span><span className="text-2xl font-bold text-slate-300">/ {questions.length}</span></div><p className="text-slate-400 font-bold uppercase tracking-widest text-xs">Điểm số của bạn</p></div>
+                                            <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-10">
+                                                <div className="bg-emerald-50 p-3 rounded-xl border border-emerald-100"><p className="text-[10px] font-black text-emerald-600 uppercase mb-1">Đúng</p><p className="text-xl font-black text-emerald-700">{calculateScore()}</p></div>
+                                                <div className="bg-red-50 p-3 rounded-xl border border-red-100"><p className="text-[10px] font-black text-red-600 uppercase mb-1">Sai</p><p className="text-xl font-black text-red-700">{Object.keys(answers).length - calculateScore()}</p></div>
+                                                <div className="bg-slate-50 p-3 rounded-xl border border-slate-200"><p className="text-[10px] font-black text-slate-500 uppercase mb-1">Bỏ qua</p><p className="text-xl font-black text-slate-600">{questions.length - Object.keys(answers).length}</p></div>
+                                                <div className="bg-emerald-50 p-3 rounded-xl border border-emerald-100"><p className="text-[10px] font-black text-emerald-600 uppercase mb-1">Cờ</p><p className="text-xl font-black text-emerald-700">{flagged.size}</p></div>
+                                            </div>
+                                            <button onClick={restartQuiz} className="w-full bg-slate-900 hover:bg-slate-800 text-white text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-slate-500/30 uppercase tracking-wide mb-3"><i className="fa-solid fa-rotate-right text-xl"></i> Làm lại bài test</button>
+                                            <button onClick={() => { setAppState('review'); setCurrentIndex(0); }} className="w-full bg-emerald-100 hover:bg-emerald-200 text-emerald-700 text-lg font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-all uppercase tracking-wide"><i className="fa-solid fa-eye text-xl"></i> Xem lại bài làm</button>
+                                        </div>
+                                    </div>
+                                ) : appState === 'review' ? (
+                                    <div className="space-y-6 animate-in fade-in duration-300">
+                                        <div className="bg-orange-50 p-4 rounded-2xl border border-orange-200 flex items-center justify-between shadow-sm sticky top-0 z-20"><h2 className="text-lg font-black text-orange-800 uppercase tracking-tight"><i className="fa-solid fa-list-check mr-2"></i> Danh sách tất cả câu hỏi</h2></div>
+                                        {questions.length > 0 ? questions.map((q, index) => {
+                                            const isSelected = !!answers[index];
+                                            const isCorrect = answers[index] === q.answer;
+                                            return (
+                                                <div key={index} id={`review-q-${index}`} className={`bg-white rounded-[1.5rem] shadow-sm border-2 p-6 md:p-8 relative overflow-hidden ${isSelected ? (isCorrect ? 'border-emerald-200' : 'border-red-200') : 'border-slate-200'}`}>
+                                                    <div className="flex justify-between items-center mb-6">
+                                                        <div className="flex items-center gap-3">
+                                                            <span className={`px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest text-white shadow-sm ${isSelected ? (isCorrect ? 'bg-emerald-500' : 'bg-red-500') : 'bg-slate-400'}`}>Câu {q.id}</span>
+                                                            {isSelected ? (isCorrect ? <span className="text-emerald-600 font-bold text-sm"><i className="fa-solid fa-check mr-1"></i>Đúng</span> : <span className="text-red-600 font-bold text-sm"><i className="fa-solid fa-xmark mr-1"></i>Sai</span>) : <span className="text-slate-500 font-bold text-sm"><i className="fa-solid fa-minus mr-1"></i>Chưa trả lời</span>}
+                                                        </div>
+                                                    </div>
+                                                    <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-snug mb-6 whitespace-pre-wrap">{q.question}</h3>
+                                                    <div className="grid gap-3 mb-6">
+                                                        {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                                            const label = q.options[key];
+                                                            if (!label) return null;
+                                                            const isUserChoice = answers[index] === key;
+                                                            const isCorrectOption = q.answer === key;
+                                                            let stateStyle = "border-slate-200 bg-slate-50 text-slate-500 opacity-70 grayscale";
+                                                            if (isCorrectOption) stateStyle = "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-sm ring-1 ring-emerald-500";
+                                                            else if (isUserChoice) stateStyle = "bg-red-50 border-red-500 text-red-800 shadow-sm";
+                                                            return (
+                                                                <div key={key} className={`w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 relative ${stateStyle}`}>
+                                                                    <span className={`w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 ${isCorrectOption ? 'bg-emerald-500 text-white border-emerald-500' : isUserChoice ? 'bg-red-500 text-white border-red-500' : 'bg-white text-slate-500 border-2 border-slate-200'}`}>{key}</span>
+                                                                    <span className="text-base font-medium leading-normal flex-1 pr-8">{label}</span>
+                                                                    {isCorrectOption && <i className="fa-solid fa-circle-check text-2xl text-emerald-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                    {isUserChoice && !isCorrectOption && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                </div>
+                                                            );
+                                                        })}
+                                                    </div>
+                                                </div>
+                                            );
+                                        }) : (
+                                            <div className="bg-red-50 text-red-600 p-8 rounded-2xl text-center border-2 border-red-200">
+                                                <i className="fa-solid fa-triangle-exclamation text-4xl mb-3"></i>
+                                                <h3 className="text-xl font-bold">Chưa có dữ liệu câu hỏi</h3>
+                                                <p className="mt-2 text-sm font-medium">Hệ thống không tìm thấy dữ liệu. Hãy kiểm tra lại phần kịch bản (script).</p>
+                                            </div>
+                                        )}
+                                    </div>
+                                ) : (
+                                    <div className="space-y-4">
+                                        {questions.length > 0 ? (
+                                            <div className="bg-white rounded-[1.5rem] shadow-sm border border-slate-200 p-6 md:p-8 relative overflow-hidden">
+                                                <div className="flex justify-between items-center mb-6">
+                                                    <div className="flex items-center gap-2">
+                                                        <span className="bg-emerald-600 text-white px-4 py-1.5 rounded-lg text-xs font-black uppercase tracking-widest shadow-sm">Câu {currentQ ? currentQ.id : ''}</span>
+                                                        <span className="text-slate-400 font-bold text-xs tracking-widest uppercase">/ {questions.length}</span>
+                                                    </div>
+                                                    <button onClick={toggleFlag} className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold border ${flagged.has(currentIndex) ? 'bg-orange-50 border-orange-400 text-orange-600' : 'bg-white border-slate-200 text-slate-400 hover:text-slate-600'}`}><i className="fa-solid fa-flag text-sm"></i><span className="hidden sm:inline">Đánh dấu</span></button>
+                                                </div>
+                                                <h3 className="text-lg md:text-xl font-bold text-slate-800 leading-snug mb-6 whitespace-pre-wrap">{currentQ ? currentQ.question : ''}</h3>
+                                                <div className="grid gap-3">
+                                                    {['A', 'B', 'C', 'D', 'E'].map(key => {
+                                                        const label = currentQ ? currentQ.options[key] : null;
+                                                        if (!label) return null;
+                                                        const isSelected = answers[currentIndex] === key;
+                                                        const isCorrect = currentQ.answer === key;
+                                                        const showAnswerState = hasAnsweredCurrent;
+                                                        let stateStyle = "border-slate-200 bg-white hover:border-emerald-300 hover:bg-emerald-50/50";
+                                                        if (showAnswerState) {
+                                                            if (isCorrect) stateStyle = "bg-emerald-50 border-emerald-500 text-emerald-800 shadow-sm";
+                                                            else if (isSelected) stateStyle = "bg-red-50 border-red-500 text-red-800 shadow-sm";
+                                                            else stateStyle = "opacity-50 border-slate-100 bg-slate-50 grayscale";
+                                                        }
+                                                        return (
+                                                            <button key={key} onClick={() => handleSelectAnswer(key)} disabled={showAnswerState} className={`group w-full p-4 rounded-xl border-2 text-left flex items-center gap-4 option-transition relative ${stateStyle}`}>
+                                                                <span className={`w-8 h-8 rounded-lg flex items-center justify-center font-bold text-base shrink-0 transition-all ${showAnswerState ? (isCorrect ? 'bg-emerald-500 text-white border-emerald-500' : isSelected ? 'bg-red-500 text-white border-red-500' : 'bg-slate-200 text-slate-400 border-slate-200') : 'bg-white text-slate-500 border-2 border-slate-200 group-hover:bg-emerald-600 group-hover:text-white group-hover:border-emerald-600'}`}>{key}</span>
+                                                                <span className="text-base font-medium leading-normal flex-1 pr-8">{label}</span>
+                                                                {showAnswerState && isCorrect && <i className="fa-solid fa-circle-check text-2xl text-emerald-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                                {showAnswerState && isSelected && !isCorrect && <i className="fa-solid fa-circle-xmark text-2xl text-red-500 absolute right-4 top-1/2 -translate-y-1/2"></i>}
+                                                            </button>
+                                                        );
+                                                    })}
+                                                </div>
+                                            </div>
+                                        ) : (
+                                            <div className="bg-red-50 text-red-600 p-8 rounded-2xl text-center border-2 border-red-200 mt-10">
+                                                <i className="fa-solid fa-triangle-exclamation text-4xl mb-3"></i>
+                                                <h3 className="text-xl font-bold">Chưa có dữ liệu câu hỏi</h3>
+                                                <p className="mt-2 text-sm font-medium">Hệ thống không tìm thấy dữ liệu. Hãy kiểm tra lại phần kịch bản (script).</p>
+                                            </div>
+                                        )}
+
+                                        {questions.length > 0 && (
+                                            <div className="flex items-center justify-between gap-4 pt-4 pb-20 md:pb-4">
+                                                <button onClick={() => setCurrentIndex(p => Math.max(0, p - 1))} disabled={currentIndex === 0} className="flex-1 bg-white border border-slate-200 px-6 py-3.5 rounded-xl font-bold text-slate-500 hover:text-slate-800 disabled:opacity-0 transition-all flex items-center justify-center gap-2 uppercase tracking-wide text-xs"><i className="fa-solid fa-chevron-left text-sm"></i> <span className="hidden sm:inline">Câu trước</span></button>
+                                                <button onClick={() => setCurrentIndex(p => Math.min(questions.length - 1, p + 1))} disabled={currentIndex === questions.length - 1} className="flex-1 bg-white border border-slate-200 px-6 py-3.5 rounded-xl font-bold text-slate-800 hover:bg-slate-50 hover:border-slate-300 transition-all shadow-sm flex items-center justify-center gap-2 uppercase tracking-wide text-xs"><span className="hidden sm:inline">Câu tiếp</span> <i className="fa-solid fa-chevron-right text-sm"></i></button>
+                                            </div>
+                                        )}
+                                    </div>
+                                )}
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            );
+        }
+
+        const root = ReactDOM.createRoot(document.getElementById('root'));
+        root.render(<App />);
+    </script>
+</body>
+</html>
